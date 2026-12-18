@@ -29,7 +29,7 @@ sources = ["src/*.cppm", "src/*.cpp"]
 
 [dependencies]
 mlibs.devtools = { git = "https://github.com/meng-engine/mlibs", rev = "6a7ea13e34882a6718c02ef640ceaac50bbb0750" }  # the common commands; run, repos (a path of this repository in the tree)
-omui.devtools = { git = "https://github.com/meng-engine/omui", rev = "0371a099f9aefb51e1e1c05c9f349ebab54cf7aa" }  # a real page (browser, cdp, pages) and the steps' support
+omui.devtools = { git = "https://github.com/meng-engine/omui", rev = "7d46385d6984c34a44b0930a027684f5af6eaa02" }  # a real page (browser, cdp, pages) and the steps' support
 mlibs.delivery = { git = "https://github.com/meng-engine/mlibs", rev = "6a7ea13e34882a6718c02ef640ceaac50bbb0750" }  # the page served as Pages serves it
 nlohmann.json    = "3.12.0"
 mcpplibs.cmdline = "0.6.0"
