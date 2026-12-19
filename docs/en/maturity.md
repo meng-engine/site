@@ -19,8 +19,9 @@ A capability below its package's label is marked in its project's feature table 
 | mrender | 12 | 9 | 0 |
 | meng | 2 | 21 | 4 |
 | gongfu | 0 | 0 | 6 |
-| mlibs | 34 | 6 | 0 |
+| mlibs | 31 | 6 | 0 |
 | examples | 11 | 0 | 0 |
+| magent | 4 | 0 | 0 |
 | build plugins (mcpp) | 1 | 0 | 0 |
 | mstudio | 2 | 4 | 1 |
 | oweb | 0 | 5 | 0 |
@@ -157,10 +158,7 @@ A capability below its package's label is marked in its project's feature table 
 
 | Package | Directory | Label |
 |---|---|---|
-| `mlibs.control` | [modules/base/control](https://github.com/meng-engine/mlibs/blob/main/modules/base/control) | stable |
-| `mlibs.control.gen` | [modules/base/control/gen](https://github.com/meng-engine/mlibs/blob/main/modules/base/control/gen) | stable |
-| `mlibs.agent` | [modules/base/agent](https://github.com/meng-engine/mlibs/blob/main/modules/base/agent) | stable |
-| `mlibs.agent.cts` | [modules/base/agent/cts](https://github.com/meng-engine/mlibs/blob/main/modules/base/agent/cts) | stable |
+| `mlibs.ops` | [modules/base/ops](https://github.com/meng-engine/mlibs/blob/main/modules/base/ops) | stable |
 | `mlibs.build` | [modules/base/build](https://github.com/meng-engine/mlibs/blob/main/modules/base/build) | stable |
 | `mlibs.compose` | [modules/base/compose](https://github.com/meng-engine/mlibs/blob/main/modules/base/compose) | preview |
 | `mlibs.cts` | [modules/base/cts](https://github.com/meng-engine/mlibs/blob/main/modules/base/cts) | stable |
@@ -213,6 +211,15 @@ A capability below its package's label is marked in its project's feature table 
 | `omui.example.markdown-stream` | [examples/09-markdown-stream](https://github.com/meng-engine/omui/blob/main/examples/09-markdown-stream) | stable |
 | `omui.example.canvas-basics` | [examples/10-canvas-basics](https://github.com/meng-engine/omui/blob/main/examples/10-canvas-basics) | stable |
 | `omui.example.notes` | [examples/12-notes](https://github.com/meng-engine/omui/blob/main/examples/12-notes) | stable |
+
+### magent
+
+| Package | Directory | Label |
+|---|---|---|
+| `meng.agent.control` | [modules/projects/magent/modules/control](https://github.com/meng-engine/magent/blob/main/modules/control) | stable |
+| `meng.agent` | [modules/projects/magent](https://github.com/meng-engine/magent/blob/main/) | stable |
+| `meng.agent.cts` | [modules/projects/magent/modules/cts](https://github.com/meng-engine/magent/blob/main/modules/cts) | stable |
+| `meng.agent.devtools` | [modules/projects/magent/tools/devtools](https://github.com/meng-engine/magent/blob/main/tools/devtools) | stable |
 
 ### build plugins (mcpp)
 
