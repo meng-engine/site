@@ -15,7 +15,7 @@ A capability below its package's label is marked in its project's feature table 
 | Project | stable | preview | experimental |
 |---|---|---|---|
 | omui | 31 | 3 | 1 |
-| hanim | 6 | 4 | 0 |
+| hanim | 3 | 4 | 0 |
 | mrender | 12 | 9 | 0 |
 | meng | 2 | 21 | 4 |
 | gongfu | 0 | 0 | 6 |
@@ -74,15 +74,12 @@ A capability below its package's label is marked in its project's feature table 
 
 | Package | Directory | Label |
 |---|---|---|
-| `sunrisepeak.hanim.core` | [modules/projects/hanim/core](https://github.com/Sunrisepeak/hanim/blob/main/modules/core) | stable |
 | `sunrisepeak.hanim` | [modules/projects/hanim](https://github.com/Sunrisepeak/hanim/blob/main/) | stable |
-| `sunrisepeak.hanim.timeline` | [modules/projects/hanim/timeline](https://github.com/Sunrisepeak/hanim/blob/main/modules/timeline) | stable |
-| `sunrisepeak.hanim.timeline.tool` | [modules/projects/hanim/timeline/tool](https://github.com/Sunrisepeak/hanim/blob/main/modules/timeline/tool) | stable |
-| `sunrisepeak.hanim.visual` | [modules/projects/hanim/visual](https://github.com/Sunrisepeak/hanim/blob/main/modules/visual) | stable |
-| `sunrisepeak.hanim.rhi` | [modules/projects/hanim/rhi](https://github.com/Sunrisepeak/hanim/blob/main/modules/rhi) | preview |
-| `sunrisepeak.hanim.studio` | [modules/projects/hanim/studio](https://github.com/Sunrisepeak/hanim/blob/main/tools/studio) | preview |
-| `sunrisepeak.hanim.skeleton` | [modules/projects/hanim/skeleton](https://github.com/Sunrisepeak/hanim/blob/main/modules/skeleton) | preview |
-| `sunrisepeak.hanim.skeleton.cts` | [modules/projects/hanim/skeleton/cts](https://github.com/Sunrisepeak/hanim/blob/main/modules/skeleton/cts) | preview |
+| `sunrisepeak.hanim.visual` | [modules/projects/hanim/modules/visual](https://github.com/Sunrisepeak/hanim/blob/main/modules/visual) | stable |
+| `sunrisepeak.hanim.rhi` | [modules/projects/hanim/modules/rhi](https://github.com/Sunrisepeak/hanim/blob/main/modules/rhi) | preview |
+| `sunrisepeak.hanim.studio` | [modules/projects/hanim/apps/hanim](https://github.com/Sunrisepeak/hanim/blob/main/apps/hanim) | preview |
+| `sunrisepeak.hanim.skeleton` | [modules/projects/hanim/modules/skeleton](https://github.com/Sunrisepeak/hanim/blob/main/modules/skeleton) | preview |
+| `sunrisepeak.hanim.skeleton.cts` | [modules/projects/hanim/modules/skeleton/cts](https://github.com/Sunrisepeak/hanim/blob/main/modules/skeleton/cts) | preview |
 | `sunrisepeak.hanim.devtools` | [modules/projects/hanim/tools/devtools](https://github.com/Sunrisepeak/hanim/blob/main/tools/devtools) | stable |
 
 ### mrender
