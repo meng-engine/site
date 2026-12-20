@@ -28,9 +28,9 @@ main = "src/main.cpp"
 sources = ["src/*.cppm", "src/*.cpp"]
 
 [dependencies]
-mlibs.devtools = { git = "https://github.com/meng-engine/mlibs", rev = "47aec0375c380a79a8c3aba69bd2e8a10c7dabea" }  # the common commands; run, repos (a path of this repository in the tree)
-omui.devtools = { git = "https://github.com/meng-engine/omui", rev = "eb0fd2770e42439f848e5434c6a56b7c58f7db30" }  # a real page (browser, cdp, pages) and the steps' support
-mlibs.delivery = { git = "https://github.com/meng-engine/mlibs", rev = "47aec0375c380a79a8c3aba69bd2e8a10c7dabea" }  # the page served as Pages serves it
+mlibs.devtools = { git = "https://github.com/meng-engine/mlibs", rev = "b04cc1eb376351ae71844d1c42dc1cdc530b721d" }  # the common commands; run, repos (a path of this repository in the tree)
+omui.devtools = { git = "https://github.com/meng-engine/omui", rev = "19fd3771c2770ea3603685a3a68768fc61b68b2a" }  # a real page (browser, cdp, pages) and the steps' support
+mlibs.delivery = { git = "https://github.com/meng-engine/mlibs", rev = "b04cc1eb376351ae71844d1c42dc1cdc530b721d" }  # the page served as Pages serves it
 nlohmann.json    = "3.12.0"
 mcpplibs.cmdline = "0.7.0"
 mcpplibs.os      = "0.4.14"

@@ -15,19 +15,19 @@ A capability below its package's label is marked in its project's feature table 
 | Project | stable | preview | experimental |
 |---|---|---|---|
 | omui | 31 | 3 | 1 |
-| hanim | 3 | 4 | 0 |
+| hanim | 3 | 4 | 2 |
 | mrender | 12 | 9 | 0 |
 | meng | 2 | 21 | 4 |
 | gongfu | 0 | 0 | 6 |
-| mlibs | 31 | 6 | 0 |
+| mlibs | 32 | 6 | 0 |
 | examples | 11 | 0 | 0 |
 | magent | 4 | 0 | 0 |
 | build plugins (mcpp) | 1 | 0 | 0 |
-| mstudio | 2 | 4 | 1 |
+| mstudio | 2 | 8 | 1 |
 | oweb | 0 | 5 | 0 |
 | works (showcase) | 0 | 11 | 5 |
 | site | 0 | 2 | 0 |
-| repository tests | 6 | 2 | 0 |
+| repository tests | 7 | 2 | 0 |
 | repository tools | 1 | 0 | 0 |
 
 ### omui
@@ -76,6 +76,8 @@ A capability below its package's label is marked in its project's feature table 
 |---|---|---|
 | `sunrisepeak.hanim` | [modules/projects/hanim](https://github.com/Sunrisepeak/hanim/blob/main/) | stable |
 | `sunrisepeak.hanim.visual` | [modules/projects/hanim/modules/visual](https://github.com/Sunrisepeak/hanim/blob/main/modules/visual) | stable |
+| `sunrisepeak.hanim.scene` | [modules/projects/hanim/modules/scene](https://github.com/Sunrisepeak/hanim/blob/main/modules/scene) | experimental |
+| `sunrisepeak.hanim.math` | [modules/projects/hanim/modules/math](https://github.com/Sunrisepeak/hanim/blob/main/modules/math) | experimental |
 | `sunrisepeak.hanim.rhi` | [modules/projects/hanim/modules/rhi](https://github.com/Sunrisepeak/hanim/blob/main/modules/rhi) | preview |
 | `sunrisepeak.hanim.studio` | [modules/projects/hanim/apps/hanim](https://github.com/Sunrisepeak/hanim/blob/main/apps/hanim) | preview |
 | `sunrisepeak.hanim.skeleton` | [modules/projects/hanim/modules/skeleton](https://github.com/Sunrisepeak/hanim/blob/main/modules/skeleton) | preview |
@@ -191,6 +193,7 @@ A capability below its package's label is marked in its project's feature table 
 | `mlibs.text.fonts.arabic` | [modules/content/text/fonts/arabic](https://github.com/meng-engine/mlibs/blob/main/modules/content/text/fonts/arabic) | stable |
 | `mlibs.text.fonts.emoji` | [modules/content/text/fonts/emoji](https://github.com/meng-engine/mlibs/blob/main/modules/content/text/fonts/emoji) | stable |
 | `mlibs.text.fonts.mono` | [modules/content/text/fonts/mono](https://github.com/meng-engine/mlibs/blob/main/modules/content/text/fonts/mono) | stable |
+| `mlibs.text.fonts.math` | [modules/content/text/fonts/math](https://github.com/meng-engine/mlibs/blob/main/modules/content/text/fonts/math) | stable |
 | `mcpplibs.mpal.devtools` | [modules/base/mpal/tools/devtools](https://github.com/meng-engine/mpal/blob/main/tools/devtools) | stable |
 
 ### examples
@@ -228,7 +231,11 @@ A capability below its package's label is marked in its project's feature table 
 
 | Package | Directory | Label |
 |---|---|---|
+| `mstudio` | [modules/projects/mstudio](https://github.com/meng-engine/mstudio/blob/main/) | preview |
 | `mstudio.designer` | [modules/projects/mstudio/designer](https://github.com/meng-engine/mstudio/blob/main/modules/designer) | preview |
+| `mstudio.assets` | [modules/projects/mstudio/modules/assets](https://github.com/meng-engine/mstudio/blob/main/modules/modules/assets) | preview |
+| `mstudio.editors` | [modules/projects/mstudio/modules/editors](https://github.com/meng-engine/mstudio/blob/main/modules/modules/editors) | preview |
+| `mstudio.plugin.cts` | [modules/projects/mstudio/modules/plugin/cts](https://github.com/meng-engine/mstudio/blob/main/modules/modules/plugin/cts) | preview |
 | `mstudio.workspace` | [modules/projects/mstudio/workspace](https://github.com/meng-engine/mstudio/blob/main/modules/workspace) | experimental |
 | `mstudio.cli` | [modules/projects/mstudio/tools/cli](https://github.com/meng-engine/mstudio/blob/main/tools/cli) | preview |
 | `mstudio.devhost` | [modules/projects/mstudio/tools/devhost](https://github.com/meng-engine/mstudio/blob/main/tools/devhost) | stable |
@@ -281,6 +288,7 @@ A capability below its package's label is marked in its project's feature table 
 | `showcase.bench` | [tests/bench](https://github.com/meng-engine/showcase/blob/main/bench) | stable |
 | `showcase.bench.competitors` | [tests/bench/competitors](https://github.com/meng-engine/showcase/blob/main/bench/competitors) | stable |
 | `showcase.bench.competitors.apps` | [tests/bench/competitors/apps](https://github.com/meng-engine/showcase/blob/main/bench/competitors/apps) | stable |
+| `showcase.bench.formula` | [tests/bench/competitors/formula](https://github.com/meng-engine/showcase/blob/main/bench/competitors/formula) | stable |
 | `omui.size.terminal` | [tests/size/terminal](https://github.com/meng-engine/omui/blob/main/tests/size/terminal) | preview |
 | `omui.size.terminal-agent` | [tests/size/terminal-agent](https://github.com/meng-engine/omui/blob/main/tests/size/terminal-agent) | preview |
 | `omui.size.yard` | [tests/size/yard](https://github.com/meng-engine/mrender/blob/main/tests/size/yard) | stable |

@@ -15,19 +15,19 @@ omui 0.1 的每个包都在 manifest 里带三种标注之一（`[package.metada
 | 项目 | 稳定 | 预览 | 实验 |
 |---|---|---|---|
 | omui | 31 | 3 | 1 |
-| hanim | 3 | 4 | 0 |
+| hanim | 3 | 4 | 2 |
 | mrender | 12 | 9 | 0 |
 | meng | 2 | 21 | 4 |
 | gongfu | 0 | 0 | 6 |
-| mlibs | 31 | 6 | 0 |
+| mlibs | 32 | 6 | 0 |
 | 例子 | 11 | 0 | 0 |
 | magent | 4 | 0 | 0 |
 | 构建插件（mcpp） | 1 | 0 | 0 |
-| mstudio | 2 | 4 | 1 |
+| mstudio | 2 | 8 | 1 |
 | oweb | 0 | 5 | 0 |
 | 作品（showcase） | 0 | 11 | 5 |
 | 官网 | 0 | 2 | 0 |
-| 仓库测试 | 6 | 2 | 0 |
+| 仓库测试 | 7 | 2 | 0 |
 | 仓库工具 | 1 | 0 | 0 |
 
 ### omui
@@ -76,6 +76,8 @@ omui 0.1 的每个包都在 manifest 里带三种标注之一（`[package.metada
 |---|---|---|
 | `sunrisepeak.hanim` | [modules/projects/hanim](https://github.com/Sunrisepeak/hanim/blob/main/) | 稳定 |
 | `sunrisepeak.hanim.visual` | [modules/projects/hanim/modules/visual](https://github.com/Sunrisepeak/hanim/blob/main/modules/visual) | 稳定 |
+| `sunrisepeak.hanim.scene` | [modules/projects/hanim/modules/scene](https://github.com/Sunrisepeak/hanim/blob/main/modules/scene) | 实验 |
+| `sunrisepeak.hanim.math` | [modules/projects/hanim/modules/math](https://github.com/Sunrisepeak/hanim/blob/main/modules/math) | 实验 |
 | `sunrisepeak.hanim.rhi` | [modules/projects/hanim/modules/rhi](https://github.com/Sunrisepeak/hanim/blob/main/modules/rhi) | 预览 |
 | `sunrisepeak.hanim.studio` | [modules/projects/hanim/apps/hanim](https://github.com/Sunrisepeak/hanim/blob/main/apps/hanim) | 预览 |
 | `sunrisepeak.hanim.skeleton` | [modules/projects/hanim/modules/skeleton](https://github.com/Sunrisepeak/hanim/blob/main/modules/skeleton) | 预览 |
@@ -191,6 +193,7 @@ omui 0.1 的每个包都在 manifest 里带三种标注之一（`[package.metada
 | `mlibs.text.fonts.arabic` | [modules/content/text/fonts/arabic](https://github.com/meng-engine/mlibs/blob/main/modules/content/text/fonts/arabic) | 稳定 |
 | `mlibs.text.fonts.emoji` | [modules/content/text/fonts/emoji](https://github.com/meng-engine/mlibs/blob/main/modules/content/text/fonts/emoji) | 稳定 |
 | `mlibs.text.fonts.mono` | [modules/content/text/fonts/mono](https://github.com/meng-engine/mlibs/blob/main/modules/content/text/fonts/mono) | 稳定 |
+| `mlibs.text.fonts.math` | [modules/content/text/fonts/math](https://github.com/meng-engine/mlibs/blob/main/modules/content/text/fonts/math) | 稳定 |
 | `mcpplibs.mpal.devtools` | [modules/base/mpal/tools/devtools](https://github.com/meng-engine/mpal/blob/main/tools/devtools) | 稳定 |
 
 ### 例子
@@ -228,7 +231,11 @@ omui 0.1 的每个包都在 manifest 里带三种标注之一（`[package.metada
 
 | 包 | 目录 | 标注 |
 |---|---|---|
+| `mstudio` | [modules/projects/mstudio](https://github.com/meng-engine/mstudio/blob/main/) | 预览 |
 | `mstudio.designer` | [modules/projects/mstudio/designer](https://github.com/meng-engine/mstudio/blob/main/modules/designer) | 预览 |
+| `mstudio.assets` | [modules/projects/mstudio/modules/assets](https://github.com/meng-engine/mstudio/blob/main/modules/modules/assets) | 预览 |
+| `mstudio.editors` | [modules/projects/mstudio/modules/editors](https://github.com/meng-engine/mstudio/blob/main/modules/modules/editors) | 预览 |
+| `mstudio.plugin.cts` | [modules/projects/mstudio/modules/plugin/cts](https://github.com/meng-engine/mstudio/blob/main/modules/modules/plugin/cts) | 预览 |
 | `mstudio.workspace` | [modules/projects/mstudio/workspace](https://github.com/meng-engine/mstudio/blob/main/modules/workspace) | 实验 |
 | `mstudio.cli` | [modules/projects/mstudio/tools/cli](https://github.com/meng-engine/mstudio/blob/main/tools/cli) | 预览 |
 | `mstudio.devhost` | [modules/projects/mstudio/tools/devhost](https://github.com/meng-engine/mstudio/blob/main/tools/devhost) | 稳定 |
@@ -281,6 +288,7 @@ omui 0.1 的每个包都在 manifest 里带三种标注之一（`[package.metada
 | `showcase.bench` | [tests/bench](https://github.com/meng-engine/showcase/blob/main/bench) | 稳定 |
 | `showcase.bench.competitors` | [tests/bench/competitors](https://github.com/meng-engine/showcase/blob/main/bench/competitors) | 稳定 |
 | `showcase.bench.competitors.apps` | [tests/bench/competitors/apps](https://github.com/meng-engine/showcase/blob/main/bench/competitors/apps) | 稳定 |
+| `showcase.bench.formula` | [tests/bench/competitors/formula](https://github.com/meng-engine/showcase/blob/main/bench/competitors/formula) | 稳定 |
 | `omui.size.terminal` | [tests/size/terminal](https://github.com/meng-engine/omui/blob/main/tests/size/terminal) | 预览 |
 | `omui.size.terminal-agent` | [tests/size/terminal-agent](https://github.com/meng-engine/omui/blob/main/tests/size/terminal-agent) | 预览 |
 | `omui.size.yard` | [tests/size/yard](https://github.com/meng-engine/mrender/blob/main/tests/size/yard) | 稳定 |
