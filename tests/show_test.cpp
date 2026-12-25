@@ -19,6 +19,7 @@ import omui.entry.player;
 import omui.lang.js;
 import meng.agent;
 import mlibs.hash;
+import mlibs.image;
 
 using namespace mcpplibs::mtest;
 using namespace omui;
@@ -40,9 +41,12 @@ struct Stage {
     player::Player                      page;
     std::optional<generate::Generation> generation;
 
-    Stage(const player::Manifest& manifest, const std::string& replay, const std::string& show, std::string sound = {})
+    // `marks` off: the page alone, without the layer its maker is seen on (their pointer, name and words, which have a time
+    // of their own and change nothing under them: omui.ui.base's acts_layer_test).
+    Stage(const player::Manifest& manifest, const std::string& replay, const std::string& show, std::string sound = {}, bool marks = true)
         : host({.level = HeadlessLevel::pixels, .size = manifest.size}), page(host.runtime(), manifest, {lang::js::typescript(), lang::js::javascript()}) {
         expect(fatal(page.start().has_value()));
+        if (!marks) host.runtime().mount(agent_presence_slot, agent_presence({.id = "presence", .skin = AgentPresenceSkin::none}));
         settle();
         generation.emplace(host.runtime(),
                            generate::GenerationOptions{.replay = replay,
@@ -138,7 +142,19 @@ struct Stage {
             bottom = std::max(bottom, region.y + region.height);
             differ += pixels;
         }
-        return right < 0 ? std::string("nowhere") : std::format("{} px in ({:.0f}, {:.0f}) – ({:.0f}, {:.0f})", differ, left, top, right, bottom);
+        if (right < 0) return "nowhere";
+        // The first few that differ are kept to be looked at.
+        if (static int kept = 0; kept < 8) {
+            const std::filesystem::path directory = std::filesystem::temp_directory_path() / "openmui-tests" / "site-show";
+            std::filesystem::create_directories(directory);
+            for (const auto& [name, shot] : {std::pair{"is", &before}, std::pair{"should", &after}}) {
+                const auto& picture = shot->pixels;
+                (void)mlibs::image::save_png(directory / std::format("{}-{}.png", kept, name), {reinterpret_cast<const std::uint8_t*>(picture.row(0)), picture.width(), picture.height(),
+                                                                                              picture.width() * 4, mlibs::image::Alpha::premultiplied});
+            }
+            ++kept;
+        }
+        return std::format("{} px in ({:.0f}, {:.0f}) – ({:.0f}, {:.0f})", differ, left, top, right, bottom);
     }
 };
 
@@ -170,10 +186,10 @@ Site read_site() {
     auto manifest = read_manifest(here() / "mcpp.toml");
     expect(fatal(manifest.has_value())) << (manifest ? std::string() : manifest.error());
     site.manifest = std::move(*manifest);
-    site.replay = file_text(here() / "design" / "main.replay.xdef.json");
-    site.show = file_text(here() / "design" / "main.show.timeline.xdef.json");
+    site.replay = file_text(here() / "data" / "design" / "main.replay.xdef.json");
+    site.show = file_text(here() / "data" / "design" / "main.show.timeline.xdef.json");
     expect(fatal(!site.replay.empty() && !site.show.empty())) << "the replay and its show (design.show writes it)";
-    // What the page carries draws a change of words as a morph (omui.view.morphs; in every world that draws pixels):
+    // What the page carries draws a change of words as a morph (omui.core.morphs; in every world that draws pixels):
     // the test program measures with it too, else a change of words would show at once here and not there.
     if (!omui::morphs_installed()) expect(fatal(omui::install_morphs().has_value())) << "the morphs' provider";
     return site;
@@ -265,7 +281,7 @@ static UTest cases{"site.show", [] {
 
     "the show sampled in time: each beat ends on its step, passes between, and lands where it is taken — paused, sent on or back"_test = [] {
         const Site site = read_site();
-        Stage stage(*site.manifest, site.replay, site.show);
+        Stage stage(*site.manifest, site.replay, site.show, {}, false);
         using Shot = Stage::Shot;
 
         // Where each step is, gone to and settled (a page as it ships shows it at once); 0 the page as it ships.
@@ -488,10 +504,10 @@ static UTest cases{"site.show", [] {
         expect(eq(filmed->frames, film.size()) && film.size() >= static_cast<std::size_t>(filmed->seconds * 30)) << std::format("{} frames for {:.2f} s", film.size(), filmed->seconds);
         // The page as the visitor's key plays it, at the show's own 60 a second: every other frame is the film's time.
         Stage stage(*site.manifest, site.replay, site.show);
-        // Its sound, as the show states it (design/main.direction.xdef.json): the score under it and the chimes' bank,
-        // beside the show; a `step` chime at the start of each beat that changes what is seen — not the still last one.
-        expect(filmed->score.filename() == "main.music.xdef.ts" && std::filesystem::exists(filmed->score)) << filmed->score.generic_string();
-        expect(filmed->sounds.filename() == "main.sound.xdef.ts" && std::filesystem::exists(filmed->sounds)) << filmed->sounds.generic_string();
+        // Its sound, as the show states it (data/design/main.direction.xdef.json): the score under it and the chimes' bank,
+        // in src/design/; a `step` chime at the start of each beat that changes what is seen — not the still last one.
+        expect(filmed->score.filename() == "score.ts" && std::filesystem::exists(filmed->score)) << filmed->score.generic_string();
+        expect(filmed->sounds.filename() == "sounds.ts" && std::filesystem::exists(filmed->sounds)) << filmed->sounds.generic_string();
         const std::vector<double> beats = stage.where().beats;
         expect(fatal(!beats.empty() && filmed->cues.size() == beats.size() - 1)) << std::format("{} chimes for {} beats", filmed->cues.size(), beats.size());
         double start = 0;

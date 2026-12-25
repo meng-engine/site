@@ -87,9 +87,9 @@ omui::View view(const State& s) {
 
 ## Components and themes
 
-- Components are in [`components`](https://github.com/meng-engine/omui/blob/main/components): buttons, text boxes, switches, sliders, grids, trees, tabs, a canvas, Markdown … all imported from `openmui`.
+- Components are in [`components`](https://github.com/meng-engine/omui/blob/main/modules/components): buttons, text boxes, switches, sliders, grids, trees, tabs, a canvas, Markdown … all imported from `openmui`.
 - A theme is data: `omui.theme("dark", "compact")` stacks layers (dark, compact, reduced motion); `omui.theme("system")` is light or dark as the person prefers and turns when the system's setting does (a scheme: two themes by name, your own pair the same way); your own theme is [example 06](https://github.com/meng-engine/omui/blob/main/examples/06-theming).
-- A style pack (glass, neon, ink, Fluent, Material …) changes the whole look and motion and leaves the semantic tree as it was: the [style gallery](https://github.com/meng-engine/omui/blob/main/gallery/style-gallery).
+- A style pack (glass, neon, ink, Fluent, Material …) changes the whole look and motion and leaves the semantic tree as it was: the [style gallery](https://github.com/meng-engine/omui/blob/main/apps/style-gallery).
 - Your own component begins with its contract; the bindings are generated: [example 04](https://github.com/meng-engine/omui/blob/main/examples/04-rating).
 
 ## Tests

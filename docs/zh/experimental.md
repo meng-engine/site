@@ -54,7 +54,7 @@
 
 ## meng
 
-包：`meng.cli` · [README](https://github.com/meng-engine/meng/blob/main/tools/cli/README.md)
+包：`meng.cli` · [README](https://github.com/meng-engine/meng/blob/main/apps/meng/README.md)
 
 - **目标**：(plan §4.5, RC3.10): the toolchain's whole is one entry and one workbench: each project's toolkit reached the same way alone or composed, and the cross-project tools (the inspector) here as compositions.
 - **现状**：the unified command and MCP server over the linked toolkits, and the toolkits a project offers (gongfu's studio, Meng Studio's `mstudio`) found at run time and run as their own programs; the Inspector composed here. Live Design's composition of the interface's and hanim's design adapters in one workspace is Meng Studio's (`mstudio.workspace`, D-294), as the designer is.
@@ -64,7 +64,7 @@
 
 ## meng.audition
 
-包：`meng.audition` · [README](https://github.com/meng-engine/meng/blob/main/tools/audition/README.md)
+包：`meng.audition` · [README](https://github.com/meng-engine/meng/blob/main/modules/audition/README.md)
 
 - **目标**：audition any automated property of any track (gain, pan, a filter's cut-off) against the track's own sounds, beside the timeline it came from.
 - **现状**：one clip's keyed gain on a real bus under a reference tone; the view's frames, sheet, animation and report; the sound the same at any observation rate.
@@ -82,6 +82,26 @@
 - **局限**：one playfield — a flat floor between two walls (`stage_width`), the work's six stages pictures over it — and 2D; no network transport (meng.net has none).
 - **毕业条件**：two characters play a whole match from the release's packages; an agent plays one at a person's tier; the match's contract runs green on every tier-1 row; the SF6 comparison at par on hit feel and readability.
 
+## mlibs.shape — a part drawn flat and given a thickness: a constrained sketch, combined regions, a plate with named faces
+
+包：`mlibs.shape` · [README](https://github.com/meng-engine/mlibs/blob/main/modules/base/shape/README.md)
+
+- **目标**：a parametric part as a program's own data — the same from a sketch to a plate to a file, its faces named for a person and an agent to point at — and the contracts (`geom::Shape`, names, regions, steps) that a kernel of solids is later given to.
+- **现状**：the library above, headless; a sketch of 52 elements under 100 constraints solved as it is dragged in 0.23 ms (release, 2026-12-23, the development machine under other builds, each drag the best of three); areas and volumes to 10⁻⁹ of their closed forms.
+- **差距**：no reference dimension (one measured and shown, not solved for). Meng Studio's parts ([mstudio.part](https://github.com/meng-engine/mstudio/blob/main/modules/part)) keep these as `part@1` documents, with an operation catalog and a viewport that picks faces by name.
+- **局限**：one thickness for the whole part; no solids combined with one another, fillets, chamfers, NURBS, assemblies or drawings (a kernel's, to come through `geom::Shape`); sketches draw lines, arcs and circles, Béziers come only as regions; a conflict is found by leaving constraints out in turn, so naming it takes several solves for each constraint of the part; that constraints cannot all hold is told by the solves not getting there from any of their starts, not proved.
+- **毕业条件**：a second consumer besides Meng Studio's parts, and reference dimensions.
+
+## mstudio.part — parts designed in Meng Studio: a constrained sketch and a thickness, by people and agents alike
+
+包：`mstudio.part` · [README](https://github.com/meng-engine/mstudio/blob/main/modules/part/README.md)
+
+- **目标**：a part designed by an agent from the catalog alone and by a person in the viewport, the same operations, every change undone as it was.
+- **现状**：the document, the service and the designer ([plugin](https://github.com/meng-engine/mstudio/blob/main/modules/plugins/part)): an agent's four-hole plate from the catalog alone ([service_test](https://github.com/meng-engine/mstudio/blob/main/modules/part/tests/service_test.cpp)), a person's hole chosen and resized in the viewport ([part_designer_test](https://github.com/meng-engine/mstudio/blob/main/apps/mstudio/tests/cli/part_designer_test.cpp)).
+- **差距**：outlines drawn by hand in the designer; the Web page.
+- **局限**：one thickness for a part; no solids combined with one another, fillets, chamfers, NURBS, assemblies or drawings.
+- **毕业条件**：outlines drawn by hand, the Web page, and a second user of the parts.
+
 ## mstudio.workspace
 
 包：`mstudio.workspace` · [README](https://github.com/meng-engine/mstudio/blob/main/modules/workspace/README.md)
@@ -92,9 +112,18 @@
 - **局限**：two domains only, both of documents on disk; the interface's domain is its view documents, not a running application's scripts.
 - **毕业条件**：the workspace served as operations in the development player, with a headless case that designs a UI and an animation through them.
 
+## mstudio-page
+
+包：`mstudio.page` · [README](https://github.com/meng-engine/mstudio/blob/main/apps/mstudio-page/README.md)
+
+- **目标**：the desktop workbench's acceptance cases, in Chromium, Firefox and WebKit.
+- **差距**：one program with every domain; Firefox and WebKit are looked at by hand, no test runs them.
+- **局限**：a browser that keeps no files (WebKit's private browsing) opens the project for the visit alone, and the bar says what is not saved and why; one project a page; a page takes no connections, so it follows a project and never shares one; no plugin is installed in a page yet.
+- **毕业条件**：the page's test in the three engines, an agent without a skill doing a task through its endpoint, and the frame bound of the weaker machines (D-187) held in Chromium.
+
 ## 格斗游戏 — the fighting game
 
-包：`showcase.fighting`, `showcase.fighting.headless` · [README](https://github.com/meng-engine/showcase/blob/main/works/fighting/README.md)
+包：`showcase.fighting`, `showcase.fighting.headless` · [README](https://github.com/meng-engine/showcase/blob/main/apps/fighting/README.md)
 
 - **目标**：a fighting game of top independent quality, side by side with Street Fighter 6 (2D against 3D the only allowance).
 - **现状**：seven fighters, title and select screens, six home stages, training mode with boxes and a frame meter; gongfu's deterministic rollback core underneath; the fight on its own at the runtime, played through by an agent on a person's tier (`headless`).
@@ -104,7 +133,7 @@
 
 ## Glade
 
-包：`showcase.glade.headless` · [README](https://github.com/meng-engine/showcase/blob/main/works/glade/README.md)
+包：`showcase.glade.headless` · [README](https://github.com/meng-engine/showcase/blob/main/apps/glade/README.md)
 
 - **目标**：emergence of the class of an open-world sandbox (side by side with a comparable scene of Breath of the Wild, T5.8f): fire, water, wind, ice and lightning answering by the laws, every answer explainable.
 - **现状**：the simulation (T5.8a) — terrain, carriers in one state that is a value, the seven verbs as causes; the game at the runtime (T5.8b): an agent reading only the view meets three of the four goals by trying the hand on branches (3 branches), each answer back to the hand (`glade.headless`).
@@ -114,7 +143,7 @@
 
 ## Swarm
 
-包：`showcase.swarm.headless`, `showcase.swarm.window` · [README](https://github.com/meng-engine/showcase/blob/main/works/swarm/README.md)
+包：`showcase.swarm.headless`, `showcase.swarm.window` · [README](https://github.com/meng-engine/showcase/blob/main/apps/swarm/README.md)
 
 - **目标**：a game an agent makes from one prompt on the engine, as good as one made by hand (T2.8).
 - **现状**：the rules, the runtime, the program over lines, and a window that draws the arena (`swarm::picture`) and is played by a person; the one-prompt run took 538 s and 55 turns.

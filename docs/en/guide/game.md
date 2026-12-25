@@ -80,9 +80,9 @@ As whom an agent plays is yours to say: the **human tier** is shown what a perso
 
 Put [a world of matter](world.md) in the state (it is a value: a copy is a branch) and the game adds only what is its own: how a character reads the world, how its tools write to it, what winning is.
 
-[Kiln](https://github.com/meng-engine/showcase/blob/main/works/kiln) is a small game made so: Mui the pixel cat goes through caverns with spells of fire, water and bombs, and nothing is scripted — a barricade of wood burns open, a crate floats, a wall of stone is blown through, water sets lava to stone. Its tests have a play-tester that uses only the six operations above: it finishes the cavern, and in a cavern broken on purpose it stops and says where it is stuck.
+[Kiln](https://github.com/meng-engine/showcase/blob/main/apps/kiln) is a small game made so: Mui the pixel cat goes through caverns with spells of fire, water and bombs, and nothing is scripted — a barricade of wood burns open, a crate floats, a wall of stone is blown through, water sets lava to stone. Its tests have a play-tester that uses only the six operations above: it finishes the cavern, and in a cavern broken on purpose it stops and says where it is stuck.
 
-The [widget breakout](https://github.com/meng-engine/showcase/blob/main/works/widget-breakout) is another: its bricks are real interface components, and an agent copilot plays beside you.
+The [widget breakout](https://github.com/meng-engine/showcase/blob/main/apps/widget-breakout) is another: its bricks are real interface components, and an agent copilot plays beside you.
 
 ## A game with a window
 

@@ -14,18 +14,18 @@ A capability below its package's label is marked in its project's feature table 
 
 | Project | stable | preview | experimental |
 |---|---|---|---|
-| omui | 31 | 3 | 1 |
-| hanim | 3 | 4 | 2 |
-| mrender | 12 | 9 | 0 |
+| omui | 29 | 9 | 1 |
+| hanim | 3 | 6 | 2 |
+| mrender | 10 | 12 | 0 |
 | meng | 2 | 21 | 4 |
 | gongfu | 0 | 0 | 6 |
-| mlibs | 32 | 6 | 0 |
+| mlibs | 35 | 14 | 1 |
 | examples | 11 | 0 | 0 |
 | magent | 4 | 0 | 0 |
 | build plugins (mcpp) | 1 | 0 | 0 |
-| mstudio | 2 | 8 | 1 |
+| mstudio | 2 | 13 | 3 |
 | oweb | 0 | 5 | 0 |
-| works (showcase) | 0 | 11 | 5 |
+| works (showcase) | 0 | 9 | 5 |
 | site | 0 | 2 | 0 |
 | repository tests | 7 | 2 | 0 |
 | repository tools | 1 | 0 | 0 |
@@ -34,41 +34,45 @@ A capability below its package's label is marked in its project's feature table 
 
 | Package | Directory | Label |
 |---|---|---|
-| `omui.abi` | [modules/projects/omui/abi](https://github.com/meng-engine/omui/blob/main/modules/abi) | stable |
-| `omui.accessibility` | [modules/projects/omui/accessibility](https://github.com/meng-engine/omui/blob/main/modules/accessibility) | stable |
-| `omui.accessibility.bridge` | [modules/projects/omui/accessibility/bridge](https://github.com/meng-engine/omui/blob/main/modules/accessibility/bridge) | stable |
-| `omui.agent` | [modules/projects/omui/agent](https://github.com/meng-engine/omui/blob/main/modules/agent) | stable |
-| `omui.core` | [modules/projects/omui/core](https://github.com/meng-engine/omui/blob/main/modules/core) | stable |
-| `omui.sdk` | [modules/projects/omui/sdk](https://github.com/meng-engine/omui/blob/main/) | stable |
-| `omui.expr` | [modules/projects/omui/expr](https://github.com/meng-engine/omui/blob/main/modules/expr) | stable |
-| `omui.host.headless` | [modules/projects/omui/host/headless](https://github.com/meng-engine/omui/blob/main/modules/host/headless) | stable |
-| `omui.host.terminal` | [modules/projects/omui/host/terminal](https://github.com/meng-engine/omui/blob/main/modules/host/terminal) | preview |
-| `omui.host.android` | [modules/projects/omui/host/android](https://github.com/meng-engine/omui/blob/main/modules/host/android) | preview |
-| `omui.host.sdl3` | [modules/projects/omui/host/sdl3](https://github.com/meng-engine/omui/blob/main/modules/host/sdl3) | stable |
-| `omui.host.sdl3.gpu` | [modules/projects/omui/host/sdl3/gpu](https://github.com/meng-engine/omui/blob/main/modules/host/sdl3/gpu) | stable |
-| `omui.host.web` | [modules/projects/omui/host/web](https://github.com/meng-engine/omui/blob/main/modules/host/web) | stable |
-| `omui.native` | [modules/projects/omui/native](https://github.com/meng-engine/omui/blob/main/modules/native) | stable |
-| `omui.player` | [modules/projects/omui/player](https://github.com/meng-engine/omui/blob/main/modules/player) | stable |
-| `omui.player.cts` | [modules/projects/omui/player/cts](https://github.com/meng-engine/omui/blob/main/modules/player/cts) | stable |
-| `omui.reflect` | [modules/projects/omui/reflect](https://github.com/meng-engine/omui/blob/main/modules/reflect) | experimental |
-| `omui.semantic` | [modules/projects/omui/semantic](https://github.com/meng-engine/omui/blob/main/modules/semantic) | stable |
-| `omui.theme` | [modules/projects/omui/theme](https://github.com/meng-engine/omui/blob/main/modules/theme) | stable |
-| `omui.view` | [modules/projects/omui/view](https://github.com/meng-engine/omui/blob/main/modules/view) | stable |
-| `omui.viewdoc` | [modules/projects/omui/viewdoc](https://github.com/meng-engine/omui/blob/main/modules/viewdoc) | stable |
-| `omui.ui.base` | [modules/projects/omui/components/base](https://github.com/meng-engine/omui/blob/main/components/base) | stable |
-| `omui.ui.canvas` | [modules/projects/omui/components/canvas](https://github.com/meng-engine/omui/blob/main/components/canvas) | stable |
-| `omui.ui.markdown` | [modules/projects/omui/components/markdown](https://github.com/meng-engine/omui/blob/main/components/markdown) | stable |
-| `omui.ui.timeline` | [modules/projects/omui/components/timeline](https://github.com/meng-engine/omui/blob/main/components/timeline) | stable |
-| `omui.lang` | [modules/projects/omui/lang](https://github.com/meng-engine/omui/blob/main/modules/lang) | stable |
-| `omui.lang.js` | [modules/projects/omui/lang/js](https://github.com/meng-engine/omui/blob/main/modules/lang/js) | stable |
-| `omui.lang.ts` | [modules/projects/omui/lang/ts](https://github.com/meng-engine/omui/blob/main/modules/lang/ts) | stable |
-| `omui.cli` | [modules/projects/omui/tools/cli](https://github.com/meng-engine/omui/blob/main/tools/cli) | stable |
+| `omui.abi` | [modules/projects/omui/modules/abi](https://github.com/meng-engine/omui/blob/main/modules/abi) | stable |
+| `omui.accessibility` | [modules/projects/omui/modules/accessibility](https://github.com/meng-engine/omui/blob/main/modules/accessibility) | stable |
+| `omui.accessibility.bridge` | [modules/projects/omui/modules/accessibility/bridge](https://github.com/meng-engine/omui/blob/main/modules/accessibility/bridge) | stable |
+| `omui.agent` | [modules/projects/omui/modules/agent](https://github.com/meng-engine/omui/blob/main/modules/agent) | stable |
+| `omui.core` | [modules/projects/omui](https://github.com/meng-engine/omui/blob/main/) | stable |
+| `omui.sdk` | [modules/projects/omui/modules/sdk](https://github.com/meng-engine/omui/blob/main/modules/sdk) | stable |
+| `omui.expr` | [modules/projects/omui/modules/expr](https://github.com/meng-engine/omui/blob/main/modules/expr) | stable |
+| `omui.host.headless` | [modules/projects/omui/modules/host/headless](https://github.com/meng-engine/omui/blob/main/modules/host/headless) | stable |
+| `omui.host.terminal` | [modules/projects/omui/modules/host/terminal](https://github.com/meng-engine/omui/blob/main/modules/host/terminal) | preview |
+| `omui.host.android` | [modules/projects/omui/modules/host/android](https://github.com/meng-engine/omui/blob/main/modules/host/android) | preview |
+| `omui.host.sdl3` | [modules/projects/omui/modules/host/sdl3](https://github.com/meng-engine/omui/blob/main/modules/host/sdl3) | stable |
+| `omui.host.sdl3.gpu` | [modules/projects/omui/modules/host/sdl3/gpu](https://github.com/meng-engine/omui/blob/main/modules/host/sdl3/gpu) | stable |
+| `omui.host.web` | [modules/projects/omui/modules/host/web](https://github.com/meng-engine/omui/blob/main/modules/host/web) | stable |
+| `omui.native` | [modules/projects/omui/modules/native](https://github.com/meng-engine/omui/blob/main/modules/native) | stable |
+| `omui.player` | [modules/projects/omui/modules/player](https://github.com/meng-engine/omui/blob/main/modules/player) | stable |
+| `omui.player.cts` | [modules/projects/omui/modules/player/cts](https://github.com/meng-engine/omui/blob/main/modules/player/cts) | stable |
+| `omui.reflect` | [modules/projects/omui/modules/reflect](https://github.com/meng-engine/omui/blob/main/modules/reflect) | experimental |
+| `omui.theme` | [modules/projects/omui/modules/theme](https://github.com/meng-engine/omui/blob/main/modules/theme) | stable |
+| `omui.viewdoc` | [modules/projects/omui/modules/viewdoc](https://github.com/meng-engine/omui/blob/main/modules/viewdoc) | stable |
+| `omui.ui.base` | [modules/projects/omui/modules/components/base](https://github.com/meng-engine/omui/blob/main/modules/components/base) | stable |
+| `omui.ui.canvas` | [modules/projects/omui/modules/components/canvas](https://github.com/meng-engine/omui/blob/main/modules/components/canvas) | stable |
+| `omui.ui.curve` | [modules/projects/omui/modules/components/curve](https://github.com/meng-engine/omui/blob/main/modules/components/curve) | preview |
+| `omui.ui.graph` | [modules/projects/omui/modules/components/graph](https://github.com/meng-engine/omui/blob/main/modules/components/graph) | preview |
+| `omui.ui.viewport` | [modules/projects/omui/modules/components/viewport](https://github.com/meng-engine/omui/blob/main/modules/components/viewport) | preview |
+| `omui.ui.manipulate` | [modules/projects/omui/modules/components/manipulate](https://github.com/meng-engine/omui/blob/main/modules/components/manipulate) | preview |
+| `omui.ui.markdown` | [modules/projects/omui/modules/components/markdown](https://github.com/meng-engine/omui/blob/main/modules/components/markdown) | stable |
+| `omui.ui.timeline` | [modules/projects/omui/modules/components/timeline](https://github.com/meng-engine/omui/blob/main/modules/components/timeline) | stable |
+| `omui.lang` | [modules/projects/omui/modules/lang](https://github.com/meng-engine/omui/blob/main/modules/lang) | stable |
+| `omui.lang.js` | [modules/projects/omui/modules/lang/js](https://github.com/meng-engine/omui/blob/main/modules/lang/js) | stable |
+| `omui.lang.ts` | [modules/projects/omui/modules/lang/ts](https://github.com/meng-engine/omui/blob/main/modules/lang/ts) | stable |
+| `omui.cli` | [modules/projects/omui/apps/omui](https://github.com/meng-engine/omui/blob/main/apps/omui) | stable |
 | `omui.devtools` | [modules/projects/omui/tools/devtools](https://github.com/meng-engine/omui/blob/main/tools/devtools) | stable |
-| `omui.gen` | [modules/projects/omui/tools/gen](https://github.com/meng-engine/omui/blob/main/tools/gen) | stable |
-| `omui.mcp` | [modules/projects/omui/tools/mcp](https://github.com/meng-engine/omui/blob/main/tools/mcp) | stable |
-| `omui.entry.player` | [modules/projects/omui/entry/player](https://github.com/meng-engine/omui/blob/main/modules/entry/player) | stable |
-| `omui.entry.launcher` | [modules/projects/omui/entry/launcher](https://github.com/meng-engine/omui/blob/main/modules/entry/launcher) | preview |
-| `omui.cts` | [modules/projects/omui/cts](https://github.com/meng-engine/omui/blob/main/modules/cts) | stable |
+| `omui.gen` | [modules/projects/omui/apps/omui-gen](https://github.com/meng-engine/omui/blob/main/apps/omui-gen) | stable |
+| `omui.mcp` | [modules/projects/omui/apps/omui-mcp](https://github.com/meng-engine/omui/blob/main/apps/omui-mcp) | stable |
+| `omui.entry.player` | [modules/projects/omui/apps/omui-player](https://github.com/meng-engine/omui/blob/main/apps/omui-player) | stable |
+| `omui.entry.launcher` | [modules/projects/omui/apps/omui-launch](https://github.com/meng-engine/omui/blob/main/apps/omui-launch) | preview |
+| `omui.cts` | [modules/projects/omui/modules/cts](https://github.com/meng-engine/omui/blob/main/modules/cts) | stable |
+| `omui.gallery.markdown_wall` | [modules/projects/omui/apps/markdown-wall](https://github.com/meng-engine/omui/blob/main/apps/markdown-wall) | preview |
+| `omui.gallery.style_gallery` | [modules/projects/omui/apps/style-gallery](https://github.com/meng-engine/omui/blob/main/apps/style-gallery) | preview |
 
 ### hanim
 
@@ -76,10 +80,12 @@ A capability below its package's label is marked in its project's feature table 
 |---|---|---|
 | `sunrisepeak.hanim` | [modules/projects/hanim](https://github.com/Sunrisepeak/hanim/blob/main/) | stable |
 | `sunrisepeak.hanim.visual` | [modules/projects/hanim/modules/visual](https://github.com/Sunrisepeak/hanim/blob/main/modules/visual) | stable |
+| `sunrisepeak.hanim.document` | [modules/projects/hanim/modules/document](https://github.com/Sunrisepeak/hanim/blob/main/modules/document) | preview |
 | `sunrisepeak.hanim.scene` | [modules/projects/hanim/modules/scene](https://github.com/Sunrisepeak/hanim/blob/main/modules/scene) | experimental |
 | `sunrisepeak.hanim.math` | [modules/projects/hanim/modules/math](https://github.com/Sunrisepeak/hanim/blob/main/modules/math) | experimental |
 | `sunrisepeak.hanim.rhi` | [modules/projects/hanim/modules/rhi](https://github.com/Sunrisepeak/hanim/blob/main/modules/rhi) | preview |
 | `sunrisepeak.hanim.studio` | [modules/projects/hanim/apps/hanim](https://github.com/Sunrisepeak/hanim/blob/main/apps/hanim) | preview |
+| `sunrisepeak.hanim.player` | [modules/projects/hanim/apps/player](https://github.com/Sunrisepeak/hanim/blob/main/apps/player) | preview |
 | `sunrisepeak.hanim.skeleton` | [modules/projects/hanim/modules/skeleton](https://github.com/Sunrisepeak/hanim/blob/main/modules/skeleton) | preview |
 | `sunrisepeak.hanim.skeleton.cts` | [modules/projects/hanim/modules/skeleton/cts](https://github.com/Sunrisepeak/hanim/blob/main/modules/skeleton/cts) | preview |
 | `sunrisepeak.hanim.devtools` | [modules/projects/hanim/tools/devtools](https://github.com/Sunrisepeak/hanim/blob/main/tools/devtools) | stable |
@@ -88,58 +94,59 @@ A capability below its package's label is marked in its project's feature table 
 
 | Package | Directory | Label |
 |---|---|---|
-| `mrender.raster` | [modules/projects/mrender/raster](https://github.com/meng-engine/mrender/blob/main/modules/raster) | stable |
-| `mrender.text` | [modules/projects/mrender/text](https://github.com/meng-engine/mrender/blob/main/modules/text) | stable |
-| `mrender.graph` | [modules/projects/mrender/graph](https://github.com/meng-engine/mrender/blob/main/modules/graph) | stable |
-| `mrender.cts` | [modules/projects/mrender/cts](https://github.com/meng-engine/mrender/blob/main/modules/cts) | stable |
-| `mrender.cells` | [modules/projects/mrender/cells](https://github.com/meng-engine/mrender/blob/main/modules/cells) | preview |
-| `mrender.display` | [modules/projects/mrender/display](https://github.com/meng-engine/mrender/blob/main/modules/display) | stable |
-| `mrender.vector` | [modules/projects/mrender/vector](https://github.com/meng-engine/mrender/blob/main/modules/vector) | stable |
-| `mrender.frame` | [modules/projects/mrender/frame](https://github.com/meng-engine/mrender/blob/main/modules/frame) | stable |
-| `mrender.scene` | [modules/projects/mrender/scene](https://github.com/meng-engine/mrender/blob/main/modules/scene) | preview |
-| `mrender.mesh` | [modules/projects/mrender/mesh](https://github.com/meng-engine/mrender/blob/main/modules/mesh) | preview |
-| `mrender.particle` | [modules/projects/mrender/particle](https://github.com/meng-engine/mrender/blob/main/modules/particle) | preview |
-| `mrender.particle.gpu` | [modules/projects/mrender/particle/gpu](https://github.com/meng-engine/mrender/blob/main/modules/particle/gpu) | preview |
-| `mrender.mesh.gpu` | [modules/projects/mrender/mesh/gpu](https://github.com/meng-engine/mrender/blob/main/modules/mesh/gpu) | preview |
-| `mrender.mesh.gpu.cts` | [modules/projects/mrender/mesh/gpu/cts](https://github.com/meng-engine/mrender/blob/main/modules/mesh/gpu/cts) | preview |
-| `mrender.asset` | [modules/projects/mrender/asset](https://github.com/meng-engine/mrender/blob/main/modules/asset) | preview |
-| `mrender.effect` | [modules/projects/mrender/effect](https://github.com/meng-engine/mrender/blob/main/modules/effect) | stable |
-| `mrender.rhi.sdl` | [modules/projects/mrender/rhi/sdl](https://github.com/meng-engine/mrender/blob/main/modules/rhi/sdl) | stable |
-| `mrender.tool` | [modules/projects/mrender/tool](https://github.com/meng-engine/mrender/blob/main/tools/tool) | preview |
-| `mrender.rhi.webgpu` | [modules/projects/mrender/rhi/webgpu](https://github.com/meng-engine/mrender/blob/main/modules/rhi/webgpu) | stable |
-| `mrender.rhi.webgl` | [modules/projects/mrender/rhi/webgl](https://github.com/meng-engine/mrender/blob/main/modules/rhi/webgl) | stable |
+| `mrender` | [modules/projects/mrender](https://github.com/meng-engine/mrender/blob/main/) | stable |
+| `mrender.text` | [modules/projects/mrender/modules/text](https://github.com/meng-engine/mrender/blob/main/modules/text) | stable |
+| `mrender.graph` | [modules/projects/mrender/modules/graph](https://github.com/meng-engine/mrender/blob/main/modules/graph) | stable |
+| `mrender.cts` | [modules/projects/mrender/modules/cts](https://github.com/meng-engine/mrender/blob/main/modules/cts) | stable |
+| `mrender.cells` | [modules/projects/mrender/modules/cells](https://github.com/meng-engine/mrender/blob/main/modules/cells) | preview |
+| `mrender.film` | [modules/projects/mrender/modules/film](https://github.com/meng-engine/mrender/blob/main/modules/film) | preview |
+| `mrender.frame` | [modules/projects/mrender/modules/frame](https://github.com/meng-engine/mrender/blob/main/modules/frame) | stable |
+| `mrender.scene` | [modules/projects/mrender/modules/scene](https://github.com/meng-engine/mrender/blob/main/modules/scene) | preview |
+| `mrender.mesh` | [modules/projects/mrender/modules/mesh](https://github.com/meng-engine/mrender/blob/main/modules/mesh) | preview |
+| `mrender.overlay` | [modules/projects/mrender/modules/overlay](https://github.com/meng-engine/mrender/blob/main/modules/overlay) | preview |
+| `mrender.overlay.gpu` | [modules/projects/mrender/modules/overlay/gpu](https://github.com/meng-engine/mrender/blob/main/modules/overlay/gpu) | preview |
+| `mrender.particle` | [modules/projects/mrender/modules/particle](https://github.com/meng-engine/mrender/blob/main/modules/particle) | preview |
+| `mrender.particle.gpu` | [modules/projects/mrender/modules/particle/gpu](https://github.com/meng-engine/mrender/blob/main/modules/particle/gpu) | preview |
+| `mrender.mesh.gpu` | [modules/projects/mrender/modules/mesh/gpu](https://github.com/meng-engine/mrender/blob/main/modules/mesh/gpu) | preview |
+| `mrender.mesh.gpu.cts` | [modules/projects/mrender/modules/mesh/gpu/cts](https://github.com/meng-engine/mrender/blob/main/modules/mesh/gpu/cts) | preview |
+| `mrender.asset` | [modules/projects/mrender/modules/asset](https://github.com/meng-engine/mrender/blob/main/modules/asset) | preview |
+| `mrender.effect` | [modules/projects/mrender/modules/effect](https://github.com/meng-engine/mrender/blob/main/modules/effect) | stable |
+| `mrender.rhi.sdl` | [modules/projects/mrender/modules/rhi/sdl](https://github.com/meng-engine/mrender/blob/main/modules/rhi/sdl) | stable |
+| `mrender.tool` | [modules/projects/mrender/apps/mrender](https://github.com/meng-engine/mrender/blob/main/apps/mrender) | preview |
+| `mrender.rhi.webgpu` | [modules/projects/mrender/modules/rhi/webgpu](https://github.com/meng-engine/mrender/blob/main/modules/rhi/webgpu) | stable |
+| `mrender.rhi.webgl` | [modules/projects/mrender/modules/rhi/webgl](https://github.com/meng-engine/mrender/blob/main/modules/rhi/webgl) | stable |
 | `mrender.devtools` | [modules/projects/mrender/tools/devtools](https://github.com/meng-engine/mrender/blob/main/tools/devtools) | stable |
 
 ### meng
 
 | Package | Directory | Label |
 |---|---|---|
-| `meng.dynamics` | [modules/projects/meng/kernel/dynamics](https://github.com/meng-engine/meng/blob/main/modules/kernel/dynamics) | preview |
-| `meng.cellular` | [modules/projects/meng/kernel/cellular](https://github.com/meng-engine/meng/blob/main/modules/kernel/cellular) | preview |
-| `meng.matter` | [modules/projects/meng/kernel/matter](https://github.com/meng-engine/meng/blob/main/modules/kernel/matter) | preview |
-| `meng.particles` | [modules/projects/meng/kernel/particles](https://github.com/meng-engine/meng/blob/main/modules/kernel/particles) | experimental |
-| `meng.field` | [modules/projects/meng/kernel/field](https://github.com/meng-engine/meng/blob/main/modules/kernel/field) | experimental |
-| `meng.matter.cts` | [modules/projects/meng/kernel/matter/cts](https://github.com/meng-engine/meng/blob/main/modules/kernel/matter/cts) | preview |
-| `meng.matter.lab` | [modules/projects/meng/kernel/matter/lab](https://github.com/meng-engine/meng/blob/main/modules/kernel/matter/lab) | preview |
-| `meng.cellular.present` | [modules/projects/meng/kernel/cellular/present](https://github.com/meng-engine/meng/blob/main/modules/kernel/cellular/present) | preview |
-| `meng.cellular.rhi` | [modules/projects/meng/kernel/cellular/rhi](https://github.com/meng-engine/meng/blob/main/modules/kernel/cellular/rhi) | preview |
-| `meng.cellular.rhi.cts` | [modules/projects/meng/kernel/cellular/rhi/cts](https://github.com/meng-engine/meng/blob/main/modules/kernel/cellular/rhi/cts) | preview |
-| `meng.audio` | [modules/projects/meng/kernel/audio](https://github.com/meng-engine/meng/blob/main/modules/kernel/audio) | preview |
-| `meng.audio.device` | [modules/projects/meng/kernel/audio/device](https://github.com/meng-engine/meng/blob/main/modules/kernel/audio/device) | preview |
-| `meng.video` | [modules/projects/meng/kernel/video](https://github.com/meng-engine/meng/blob/main/modules/kernel/video) | preview |
-| `meng.video.webm` | [modules/projects/meng/kernel/video/webm](https://github.com/meng-engine/meng/blob/main/modules/kernel/video/webm) | preview |
-| `meng.video.tool` | [modules/projects/meng/kernel/video/tool](https://github.com/meng-engine/meng/blob/main/modules/kernel/video/tool) | preview |
-| `meng.audio.timeline` | [modules/projects/meng/kernel/audio/timeline](https://github.com/meng-engine/meng/blob/main/modules/kernel/audio/timeline) | preview |
-| `meng.cli` | [modules/projects/meng/tools/cli](https://github.com/meng-engine/meng/blob/main/tools/cli) | experimental |
-| `meng.inspector` | [modules/projects/meng/tools/inspector](https://github.com/meng-engine/meng/blob/main/tools/inspector) | stable |
-| `meng.audition` | [modules/projects/meng/tools/audition](https://github.com/meng-engine/meng/blob/main/tools/audition) | experimental |
-| `meng.world` | [modules/projects/meng/game/world](https://github.com/meng-engine/meng/blob/main/modules/game/world) | preview |
-| `meng.runtime` | [modules/projects/meng/game/runtime](https://github.com/meng-engine/meng/blob/main/modules/game/runtime) | preview |
-| `meng.playtest` | [modules/projects/meng/game/playtest](https://github.com/meng-engine/meng/blob/main/modules/game/playtest) | preview |
-| `meng.input` | [modules/projects/meng/game/input](https://github.com/meng-engine/meng/blob/main/modules/game/input) | preview |
-| `meng.ui` | [modules/projects/meng/game/ui](https://github.com/meng-engine/meng/blob/main/modules/game/ui) | preview |
-| `meng.nav` | [modules/projects/meng/game/nav](https://github.com/meng-engine/meng/blob/main/modules/game/nav) | preview |
-| `meng.nav.cts` | [modules/projects/meng/game/nav/cts](https://github.com/meng-engine/meng/blob/main/modules/game/nav/cts) | preview |
+| `meng.dynamics` | [modules/projects/meng/modules/kernel/dynamics](https://github.com/meng-engine/meng/blob/main/modules/kernel/dynamics) | preview |
+| `meng.cellular` | [modules/projects/meng/modules/kernel/cellular](https://github.com/meng-engine/meng/blob/main/modules/kernel/cellular) | preview |
+| `meng.matter` | [modules/projects/meng/modules/kernel/matter](https://github.com/meng-engine/meng/blob/main/modules/kernel/matter) | preview |
+| `meng.particles` | [modules/projects/meng/modules/kernel/particles](https://github.com/meng-engine/meng/blob/main/modules/kernel/particles) | experimental |
+| `meng.field` | [modules/projects/meng/modules/kernel/field](https://github.com/meng-engine/meng/blob/main/modules/kernel/field) | experimental |
+| `meng.matter.cts` | [modules/projects/meng/modules/kernel/matter/cts](https://github.com/meng-engine/meng/blob/main/modules/kernel/matter/cts) | preview |
+| `meng.matter.lab` | [modules/projects/meng/modules/kernel/matter/lab](https://github.com/meng-engine/meng/blob/main/modules/kernel/matter/lab) | preview |
+| `meng.cellular.present` | [modules/projects/meng/modules/kernel/cellular/present](https://github.com/meng-engine/meng/blob/main/modules/kernel/cellular/present) | preview |
+| `meng.cellular.rhi` | [modules/projects/meng/modules/kernel/cellular/rhi](https://github.com/meng-engine/meng/blob/main/modules/kernel/cellular/rhi) | preview |
+| `meng.cellular.rhi.cts` | [modules/projects/meng/modules/kernel/cellular/rhi/cts](https://github.com/meng-engine/meng/blob/main/modules/kernel/cellular/rhi/cts) | preview |
+| `meng.audio` | [modules/projects/meng/modules/kernel/audio](https://github.com/meng-engine/meng/blob/main/modules/kernel/audio) | preview |
+| `meng.audio.device` | [modules/projects/meng/modules/kernel/audio/device](https://github.com/meng-engine/meng/blob/main/modules/kernel/audio/device) | preview |
+| `meng.video` | [modules/projects/meng/modules/kernel/video](https://github.com/meng-engine/meng/blob/main/modules/kernel/video) | preview |
+| `meng.video.webm` | [modules/projects/meng/modules/kernel/video/webm](https://github.com/meng-engine/meng/blob/main/modules/kernel/video/webm) | preview |
+| `meng.video.tool` | [modules/projects/meng/modules/kernel/video/tool](https://github.com/meng-engine/meng/blob/main/modules/kernel/video/tool) | preview |
+| `meng.audio.timeline` | [modules/projects/meng/modules/kernel/audio/timeline](https://github.com/meng-engine/meng/blob/main/modules/kernel/audio/timeline) | preview |
+| `meng.cli` | [modules/projects/meng/apps/meng](https://github.com/meng-engine/meng/blob/main/apps/meng) | experimental |
+| `meng.inspector` | [modules/projects/meng/apps/meng-inspector](https://github.com/meng-engine/meng/blob/main/apps/meng-inspector) | stable |
+| `meng.audition` | [modules/projects/meng/modules/audition](https://github.com/meng-engine/meng/blob/main/modules/audition) | experimental |
+| `meng.world` | [modules/projects/meng/modules/game/world](https://github.com/meng-engine/meng/blob/main/modules/game/world) | preview |
+| `meng.runtime` | [modules/projects/meng/modules/game/runtime](https://github.com/meng-engine/meng/blob/main/modules/game/runtime) | preview |
+| `meng.playtest` | [modules/projects/meng/modules/game/playtest](https://github.com/meng-engine/meng/blob/main/modules/game/playtest) | preview |
+| `meng.input` | [modules/projects/meng/modules/game/input](https://github.com/meng-engine/meng/blob/main/modules/game/input) | preview |
+| `meng.ui` | [modules/projects/meng/modules/game/ui](https://github.com/meng-engine/meng/blob/main/modules/game/ui) | preview |
+| `meng.nav` | [modules/projects/meng/modules/game/nav](https://github.com/meng-engine/meng/blob/main/modules/game/nav) | preview |
+| `meng.nav.cts` | [modules/projects/meng/modules/game/nav/cts](https://github.com/meng-engine/meng/blob/main/modules/game/nav/cts) | preview |
 | `meng.devtools` | [modules/projects/meng/tools/devtools](https://github.com/meng-engine/meng/blob/main/tools/devtools) | stable |
 
 ### gongfu
@@ -147,10 +154,10 @@ A capability below its package's label is marked in its project's feature table 
 | Package | Directory | Label |
 |---|---|---|
 | `gongfu` | [modules/projects/gongfu](https://github.com/meng-engine/gongfu/blob/main/) | experimental |
-| `gongfu.data` | [modules/projects/gongfu/data](https://github.com/meng-engine/gongfu/blob/main/modules/data) | experimental |
-| `gongfu.present2d` | [modules/projects/gongfu/present2d](https://github.com/meng-engine/gongfu/blob/main/modules/present2d) | experimental |
-| `gongfu.rules` | [modules/projects/gongfu/rules](https://github.com/meng-engine/gongfu/blob/main/modules/rules) | experimental |
-| `gongfu.studio` | [modules/projects/gongfu/studio](https://github.com/meng-engine/gongfu/blob/main/tools/studio) | experimental |
+| `gongfu.data` | [modules/projects/gongfu/modules/data](https://github.com/meng-engine/gongfu/blob/main/modules/data) | experimental |
+| `gongfu.present2d` | [modules/projects/gongfu/modules/present2d](https://github.com/meng-engine/gongfu/blob/main/modules/present2d) | experimental |
+| `gongfu.rules` | [modules/projects/gongfu/modules/rules](https://github.com/meng-engine/gongfu/blob/main/modules/rules) | experimental |
+| `gongfu.studio` | [modules/projects/gongfu/apps/gongfu-studio](https://github.com/meng-engine/gongfu/blob/main/apps/gongfu-studio) | experimental |
 | `gongfu.devtools` | [modules/projects/gongfu/tools/devtools](https://github.com/meng-engine/gongfu/blob/main/tools/devtools) | experimental |
 
 ### mlibs
@@ -162,12 +169,21 @@ A capability below its package's label is marked in its project's feature table 
 | `mlibs.compose` | [modules/base/compose](https://github.com/meng-engine/mlibs/blob/main/modules/base/compose) | preview |
 | `mlibs.cts` | [modules/base/cts](https://github.com/meng-engine/mlibs/blob/main/modules/base/cts) | stable |
 | `mlibs.delivery` | [modules/base/delivery](https://github.com/meng-engine/mlibs/blob/main/modules/base/delivery) | preview |
+| `mlibs.expr` | [modules/base/expr](https://github.com/meng-engine/mlibs/blob/main/modules/base/expr) | stable |
 | `mlibs.dynamics` | [modules/base/dynamics](https://github.com/meng-engine/mlibs/blob/main/modules/base/dynamics) | preview |
 | `mlibs.geom` | [modules/base/geom](https://github.com/meng-engine/mlibs/blob/main/modules/base/geom) | stable |
+| `mlibs.shape` | [modules/base/shape](https://github.com/meng-engine/mlibs/blob/main/modules/base/shape) | experimental |
+| `mlibs.http` | [modules/base/http](https://github.com/meng-engine/mlibs/blob/main/modules/base/http) | preview |
+| `mlibs.crypto` | [modules/base/crypto](https://github.com/meng-engine/mlibs/blob/main/modules/base/crypto) | preview |
+| `mlibs.signal` | [modules/base/signal](https://github.com/meng-engine/mlibs/blob/main/modules/base/signal) | preview |
 | `mlibs.image` | [modules/base/image](https://github.com/meng-engine/mlibs/blob/main/modules/base/image) | stable |
+| `mlibs.input` | [modules/base/input](https://github.com/meng-engine/mlibs/blob/main/modules/base/input) | stable |
 | `mlibs.json` | [modules/base/json](https://github.com/meng-engine/mlibs/blob/main/modules/base/json) | stable |
+| `mlibs.lottie` | [modules/base/lottie](https://github.com/meng-engine/mlibs/blob/main/modules/base/lottie) | preview |
 | `mlibs.project` | [modules/base/project](https://github.com/meng-engine/mlibs/blob/main/modules/base/project) | preview |
 | `mlibs.ts` | [modules/base/ts](https://github.com/meng-engine/mlibs/blob/main/modules/base/ts) | stable |
+| `mlibs.schema` | [modules/base/schema](https://github.com/meng-engine/mlibs/blob/main/modules/base/schema) | preview |
+| `mlibs.schema.tool` | [modules/base/schema/tool](https://github.com/meng-engine/mlibs/blob/main/modules/base/schema/tool) | preview |
 | `mlibs.xdef` | [modules/base/xdef](https://github.com/meng-engine/mlibs/blob/main/modules/base/xdef) | stable |
 | `mlibs.xdef.tool` | [modules/base/xdef/tool](https://github.com/meng-engine/mlibs/blob/main/modules/base/xdef/tool) | preview |
 | `mlibs.math` | [modules/base/math](https://github.com/meng-engine/mlibs/blob/main/modules/base/math) | stable |
@@ -175,6 +191,8 @@ A capability below its package's label is marked in its project's feature table 
 | `mlibs.pipeline` | [modules/base/pipeline](https://github.com/meng-engine/mlibs/blob/main/modules/base/pipeline) | stable |
 | `mcpplibs.mpal` | [modules/base/mpal](https://github.com/meng-engine/mpal/blob/main/) | preview |
 | `mlibs.simulation` | [modules/base/simulation](https://github.com/meng-engine/mlibs/blob/main/modules/base/simulation) | stable |
+| `mlibs.statechart` | [modules/base/statechart](https://github.com/meng-engine/mlibs/blob/main/modules/base/statechart) | preview |
+| `mlibs.svg` | [modules/base/svg](https://github.com/meng-engine/mlibs/blob/main/modules/base/svg) | preview |
 | `mlibs.unicode` | [modules/base/unicode](https://github.com/meng-engine/mlibs/blob/main/modules/base/unicode) | stable |
 | `mlibs.utils` | [modules/base/utils](https://github.com/meng-engine/mlibs/blob/main/modules/base/utils) | stable |
 | `mlibs.rhi` | [modules/gfx/rhi](https://github.com/meng-engine/mlibs/blob/main/modules/gfx/rhi) | stable |
@@ -194,6 +212,7 @@ A capability below its package's label is marked in its project's feature table 
 | `mlibs.text.fonts.emoji` | [modules/content/text/fonts/emoji](https://github.com/meng-engine/mlibs/blob/main/modules/content/text/fonts/emoji) | stable |
 | `mlibs.text.fonts.mono` | [modules/content/text/fonts/mono](https://github.com/meng-engine/mlibs/blob/main/modules/content/text/fonts/mono) | stable |
 | `mlibs.text.fonts.math` | [modules/content/text/fonts/math](https://github.com/meng-engine/mlibs/blob/main/modules/content/text/fonts/math) | stable |
+| `mlibs.text.fonts.stix` | [modules/content/text/fonts/stix](https://github.com/meng-engine/mlibs/blob/main/modules/content/text/fonts/stix) | stable |
 | `mcpplibs.mpal.devtools` | [modules/base/mpal/tools/devtools](https://github.com/meng-engine/mpal/blob/main/tools/devtools) | stable |
 
 ### examples
@@ -232,15 +251,22 @@ A capability below its package's label is marked in its project's feature table 
 | Package | Directory | Label |
 |---|---|---|
 | `mstudio` | [modules/projects/mstudio](https://github.com/meng-engine/mstudio/blob/main/) | preview |
-| `mstudio.designer` | [modules/projects/mstudio/designer](https://github.com/meng-engine/mstudio/blob/main/modules/designer) | preview |
-| `mstudio.assets` | [modules/projects/mstudio/modules/assets](https://github.com/meng-engine/mstudio/blob/main/modules/modules/assets) | preview |
-| `mstudio.editors` | [modules/projects/mstudio/modules/editors](https://github.com/meng-engine/mstudio/blob/main/modules/modules/editors) | preview |
-| `mstudio.plugin.cts` | [modules/projects/mstudio/modules/plugin/cts](https://github.com/meng-engine/mstudio/blob/main/modules/modules/plugin/cts) | preview |
-| `mstudio.workspace` | [modules/projects/mstudio/workspace](https://github.com/meng-engine/mstudio/blob/main/modules/workspace) | experimental |
-| `mstudio.cli` | [modules/projects/mstudio/tools/cli](https://github.com/meng-engine/mstudio/blob/main/tools/cli) | preview |
-| `mstudio.devhost` | [modules/projects/mstudio/tools/devhost](https://github.com/meng-engine/mstudio/blob/main/tools/devhost) | stable |
-| `mstudio.player` | [modules/projects/mstudio/tools/player](https://github.com/meng-engine/mstudio/blob/main/tools/player) | preview |
+| `mstudio.designer` | [modules/projects/mstudio/modules/designer](https://github.com/meng-engine/mstudio/blob/main/modules/designer) | preview |
+| `mstudio.assets` | [modules/projects/mstudio/modules/assets](https://github.com/meng-engine/mstudio/blob/main/modules/assets) | preview |
+| `mstudio.vector` | [modules/projects/mstudio/modules/vector](https://github.com/meng-engine/mstudio/blob/main/modules/vector) | preview |
+| `mstudio.part` | [modules/projects/mstudio/modules/part](https://github.com/meng-engine/mstudio/blob/main/modules/part) | experimental |
+| `mstudio.editors` | [modules/projects/mstudio/modules/editors](https://github.com/meng-engine/mstudio/blob/main/modules/editors) | preview |
+| `mstudio.project` | [modules/projects/mstudio/modules/project](https://github.com/meng-engine/mstudio/blob/main/modules/project) | preview |
+| `mstudio.plugin.cts` | [modules/projects/mstudio/modules/plugin/cts](https://github.com/meng-engine/mstudio/blob/main/modules/plugin/cts) | preview |
+| `mstudio.workspace` | [modules/projects/mstudio/modules/workspace](https://github.com/meng-engine/mstudio/blob/main/modules/workspace) | experimental |
+| `mstudio.cli` | [modules/projects/mstudio/apps/mstudio](https://github.com/meng-engine/mstudio/blob/main/apps/mstudio) | preview |
+| `mstudio.devhost` | [modules/projects/mstudio/apps/mstudio-devhost](https://github.com/meng-engine/mstudio/blob/main/apps/mstudio-devhost) | stable |
+| `mstudio.player` | [modules/projects/mstudio/apps/mstudio-player](https://github.com/meng-engine/mstudio/blob/main/apps/mstudio-player) | preview |
+| `mstudio.page` | [modules/projects/mstudio/apps/mstudio-page](https://github.com/meng-engine/mstudio/blob/main/apps/mstudio-page) | experimental |
 | `mstudio.example.live_design` | [modules/projects/mstudio/examples/live-design](https://github.com/meng-engine/mstudio/blob/main/examples/live-design) | stable |
+| `mstudio.example.one_dot` | [modules/projects/mstudio/examples/one-dot](https://github.com/meng-engine/mstudio/blob/main/examples/one-dot) | preview |
+| `mstudio.example.status_bar` | [modules/projects/mstudio/examples/status-bar](https://github.com/meng-engine/mstudio/blob/main/examples/status-bar) | preview |
+| `mstudio.example.tables` | [modules/projects/mstudio/examples/tables](https://github.com/meng-engine/mstudio/blob/main/examples/tables) | preview |
 | `mstudio.devtools` | [modules/projects/mstudio/tools/devtools](https://github.com/meng-engine/mstudio/blob/main/tools/devtools) | preview |
 
 ### oweb
@@ -248,9 +274,9 @@ A capability below its package's label is marked in its project's feature table 
 | Package | Directory | Label |
 |---|---|---|
 | `oweb` | [modules/projects/oweb](https://github.com/meng-engine/oweb/blob/main/) | preview |
-| `oweb.shell` | [modules/projects/oweb/shell](https://github.com/meng-engine/oweb/blob/main/modules/shell) | preview |
-| `oweb.reader` | [modules/projects/oweb/reader](https://github.com/meng-engine/oweb/blob/main/modules/reader) | preview |
-| `oweb.rules` | [modules/projects/oweb/rules](https://github.com/meng-engine/oweb/blob/main/modules/rules) | preview |
+| `oweb.shell` | [modules/projects/oweb/modules/shell](https://github.com/meng-engine/oweb/blob/main/modules/shell) | preview |
+| `oweb.reader` | [modules/projects/oweb/modules/reader](https://github.com/meng-engine/oweb/blob/main/modules/reader) | preview |
+| `oweb.rules` | [modules/projects/oweb/modules/rules](https://github.com/meng-engine/oweb/blob/main/modules/rules) | preview |
 | `oweb.devtools` | [modules/projects/oweb/tools/devtools](https://github.com/meng-engine/oweb/blob/main/tools/devtools) | preview |
 
 ### works (showcase)
@@ -258,21 +284,19 @@ A capability below its package's label is marked in its project's feature table 
 | Package | Directory | Label |
 |---|---|---|
 | `showcase.devtools` | [showcase/tools/devtools](https://github.com/meng-engine/showcase/blob/main/tools/devtools) | preview |
-| `showcase.fighting` | [showcase/fighting](https://github.com/meng-engine/showcase/blob/main/works/fighting) | experimental |
-| `showcase.fighting.headless` | [showcase/fighting/headless](https://github.com/meng-engine/showcase/blob/main/works/fighting/headless) | experimental |
-| `omui.gallery.markdown_wall` | [showcase/markdown-wall](https://github.com/meng-engine/omui/blob/main/gallery/markdown-wall) | preview |
-| `showcase.promo_video` | [showcase/promo-video](https://github.com/meng-engine/showcase/blob/main/works/promo-video) | preview |
-| `omui.gallery.style_gallery` | [showcase/style-gallery](https://github.com/meng-engine/omui/blob/main/gallery/style-gallery) | preview |
-| `showcase.widget_breakout` | [showcase/widget-breakout](https://github.com/meng-engine/showcase/blob/main/works/widget-breakout) | preview |
-| `showcase.widget_breakout.headless` | [showcase/widget-breakout/headless](https://github.com/meng-engine/showcase/blob/main/works/widget-breakout/headless) | preview |
-| `showcase.kiln` | [showcase/kiln](https://github.com/meng-engine/showcase/blob/main/works/kiln) | preview |
-| `showcase.kiln.window` | [showcase/kiln/window](https://github.com/meng-engine/showcase/blob/main/works/kiln/window) | preview |
-| `showcase.quay` | [showcase/quay](https://github.com/meng-engine/showcase/blob/main/works/quay) | preview |
-| `showcase.quay.play` | [showcase/quay/play](https://github.com/meng-engine/showcase/blob/main/works/quay/play) | preview |
-| `showcase.quay.window` | [showcase/quay/window](https://github.com/meng-engine/showcase/blob/main/works/quay/window) | preview |
-| `showcase.glade.headless` | [showcase/glade/headless](https://github.com/meng-engine/showcase/blob/main/works/glade/headless) | experimental |
-| `showcase.swarm.headless` | [showcase/swarm/headless](https://github.com/meng-engine/showcase/blob/main/works/swarm/headless) | experimental |
-| `showcase.swarm.window` | [showcase/swarm/window](https://github.com/meng-engine/showcase/blob/main/works/swarm/window) | experimental |
+| `showcase.fighting` | [showcase/fighting](https://github.com/meng-engine/showcase/blob/main/apps/fighting) | experimental |
+| `showcase.fighting.headless` | [showcase/fighting/headless](https://github.com/meng-engine/showcase/blob/main/apps/fighting/headless) | experimental |
+| `showcase.promo_video` | [showcase/promo-video](https://github.com/meng-engine/showcase/blob/main/apps/promo-video) | preview |
+| `showcase.widget_breakout` | [showcase/widget-breakout](https://github.com/meng-engine/showcase/blob/main/apps/widget-breakout) | preview |
+| `showcase.widget_breakout.headless` | [showcase/widget-breakout/headless](https://github.com/meng-engine/showcase/blob/main/apps/widget-breakout/headless) | preview |
+| `showcase.kiln` | [showcase/kiln](https://github.com/meng-engine/showcase/blob/main/apps/kiln) | preview |
+| `showcase.kiln.window` | [showcase/kiln/window](https://github.com/meng-engine/showcase/blob/main/apps/kiln/window) | preview |
+| `showcase.quay` | [showcase/quay](https://github.com/meng-engine/showcase/blob/main/apps/quay) | preview |
+| `showcase.quay.play` | [showcase/quay/play](https://github.com/meng-engine/showcase/blob/main/apps/quay/play) | preview |
+| `showcase.quay.window` | [showcase/quay/window](https://github.com/meng-engine/showcase/blob/main/apps/quay/window) | preview |
+| `showcase.glade.headless` | [showcase/glade/headless](https://github.com/meng-engine/showcase/blob/main/apps/glade/headless) | experimental |
+| `showcase.swarm.headless` | [showcase/swarm/headless](https://github.com/meng-engine/showcase/blob/main/apps/swarm/headless) | experimental |
+| `showcase.swarm.window` | [showcase/swarm/window](https://github.com/meng-engine/showcase/blob/main/apps/swarm/window) | experimental |
 
 ### site
 
@@ -285,10 +309,10 @@ A capability below its package's label is marked in its project's feature table 
 
 | Package | Directory | Label |
 |---|---|---|
-| `showcase.bench` | [tests/bench](https://github.com/meng-engine/showcase/blob/main/bench) | stable |
-| `showcase.bench.competitors` | [tests/bench/competitors](https://github.com/meng-engine/showcase/blob/main/bench/competitors) | stable |
-| `showcase.bench.competitors.apps` | [tests/bench/competitors/apps](https://github.com/meng-engine/showcase/blob/main/bench/competitors/apps) | stable |
-| `showcase.bench.formula` | [tests/bench/competitors/formula](https://github.com/meng-engine/showcase/blob/main/bench/competitors/formula) | stable |
+| `showcase.bench` | [tests/bench](https://github.com/meng-engine/showcase/blob/main/tests/bench) | stable |
+| `showcase.bench.competitors` | [tests/bench/competitors](https://github.com/meng-engine/showcase/blob/main/tests/bench/competitors) | stable |
+| `showcase.bench.competitors.apps` | [tests/bench/competitors/apps](https://github.com/meng-engine/showcase/blob/main/tests/bench/competitors/apps) | stable |
+| `showcase.bench.formula` | [tests/bench/competitors/formula](https://github.com/meng-engine/showcase/blob/main/tests/bench/competitors/formula) | stable |
 | `omui.size.terminal` | [tests/size/terminal](https://github.com/meng-engine/omui/blob/main/tests/size/terminal) | preview |
 | `omui.size.terminal-agent` | [tests/size/terminal-agent](https://github.com/meng-engine/omui/blob/main/tests/size/terminal-agent) | preview |
 | `omui.size.yard` | [tests/size/yard](https://github.com/meng-engine/mrender/blob/main/tests/size/yard) | stable |

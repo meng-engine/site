@@ -80,9 +80,9 @@ Agent 以什么身份玩由你决定：**人的档位**只看得到人看得到�
 
 把[物质世界](world.md)放进状态里（它是一个值，复制即分叉），游戏只需要加上自己的那一点：角色怎么读世界、道具怎么写世界、怎样算赢。
 
-[Kiln](https://github.com/meng-engine/showcase/blob/main/works/kiln) 是这样做的一个小游戏：像素猫 Mui 拿着火、水、炸弹三种法术过洞穴，没有一处是脚本——木障被火烧开，箱子浮在水上，石墙被炸开，水把岩浆浇成石头。它的测试里有一个只用上面六个操作的试玩员，能通关，也能在一个故意做坏的关卡里停下来并说出卡在哪。
+[Kiln](https://github.com/meng-engine/showcase/blob/main/apps/kiln) 是这样做的一个小游戏：像素猫 Mui 拿着火、水、炸弹三种法术过洞穴，没有一处是脚本——木障被火烧开，箱子浮在水上，石墙被炸开，水把岩浆浇成石头。它的测试里有一个只用上面六个操作的试玩员，能通关，也能在一个故意做坏的关卡里停下来并说出卡在哪。
 
-[组件打砖块](https://github.com/meng-engine/showcase/blob/main/works/widget-breakout)是另一个：砖块是真的界面组件，一个 Agent 副驾和你一起玩。
+[组件打砖块](https://github.com/meng-engine/showcase/blob/main/apps/widget-breakout)是另一个：砖块是真的界面组件，一个 Agent 副驾和你一起玩。
 
 ## 有窗口的游戏
 

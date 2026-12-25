@@ -21,7 +21,7 @@ omui doctor                   # 缺什么工具、各自干什么用
 ## 2. 新建并运行
 
 ```sh
-omui new hello                # 默认 TypeScript 模板；--template app-cpp 用 C++；`omui templates` 看全部
+omui new hello                # 默认 TypeScript 模板；--template app-cpp 用 C++，app-terminal 做终端应用；`omui templates` 看全部
 cd hello
 omui dev                      # 开发模式：保存即生效；有 Meng Studio 时窗口就是设计器
 ```
@@ -73,6 +73,8 @@ omui agent act hello main/click activate       # 按那个按钮
 ## 5. 按发布的样子：共用运行时上的数据
 
 TypeScript 应用是数据：它的 `mcpp.toml`、`omui.config.ts` 和 `app/`，几 KB。清单在 `[package.metadata.openmui.runtime]` 里写它要运行时提供什么：`openmui = "0.5"`，脚本按哪个规范版本写；`needs = ["agent"]`，用到的能力（`agent`、`generate`、`gpu`、`accessibility-bridge`）；只有必须时才钉一个确切的运行时，`runtime = "=0.1.0"`。模板写好了第一项。
+
+`omui-launch` 不读 TOML：它读 `mcpp.toml` 旁的 `mcpp.toml.json`（清单的 JSON 形式），`omui run` 与 `omui package` 写出它。作为数据发布的应用带着它。改了 `mcpp.toml` 之后，直接运行 `omui-launch` 之前先运行这两个命令之一，它读到的才是新的声明。`omui package` 把应用打在程序旁（模板的 `[pack] include`：`mcpp.toml`、快照、`omui.config.ts`、`app/`），打出的程序在哪里启动都运行这个应用。
 
 几个版本的运行时并存安装，每个版本一个目录。运行时的包把 `omui-launch` 放上 PATH，它在已装的运行时里选满足声明的最新一个启动应用；有满足的时，`omui run` 也经由它。
 
