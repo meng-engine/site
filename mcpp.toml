@@ -45,27 +45,27 @@ main = { from = "omui.entry.player/closure" }  # the components its scripts name
 exceptions = "wasm"
 
 [dependencies]
-omui.entry.player = { git = "https://github.com/meng-engine/omui", rev = "eceb1aff7ad675319c158eb394a011d730fb7112", features = ["no-aat-text"] }  # its faces are packed with it: OpenType layout, set horizontally
+omui.entry.player = { git = "https://github.com/meng-engine/omui", rev = "bbc9f01dae240580df654b1d894c25ede2b68eef", features = ["no-aat-text"] }  # its faces are packed with it: OpenType layout, set horizontally
 # Its designer ships with it (omui.config.ts designer.release): dormant until the person links their own agent (D-149).
-mstudio.designer = { git = "https://github.com/meng-engine/mstudio", rev = "431c16460ee56a07f6cc98d7409282288c04ffc6" }
+mstudio.designer = { git = "https://github.com/meng-engine/mstudio", rev = "e5c8e889aac507722b8afd93408371703f09b55b" }
 
 # Its build program (build.mcpp): the page on the Web (omui build --web).
 [build-dependencies]
-omui.build = { git = "https://github.com/meng-engine/omui", rev = "eceb1aff7ad675319c158eb394a011d730fb7112", host-module = true }
+omui.build = { git = "https://github.com/meng-engine/omui", rev = "bbc9f01dae240580df654b1d894c25ede2b68eef", host-module = true }
 # The show's sound (AG8): the engine's video command renders what the show's timeline states when the page is packed.
-meng.video.tool = { git = "https://github.com/meng-engine/meng", rev = "b029bcf9ed105a0f5ca048dd374c2d7695864a2d", tools = ["video"] }
+meng.video.tool = { git = "https://github.com/meng-engine/meng", rev = "64ec71b2ed61b46d7f021fbcd939fe2888c91758", tools = ["video"] }
 
 # Its tests drive the page without a window, as an agent does (omui doctor's app.headless-test), and design it
 # from what omui new writes through the designer's verbs (tests/design_test.cpp).
 [dev-dependencies]
 mcpplibs.mtest = "0.11.7"
 mcpplibs.os    = "0.4.23"
-mlibs.utils = { git = "https://github.com/meng-engine/mlibs", rev = "520892493aeafb232c926fd48020f79c12c6b4a3" }
-meng.agent = { git = "https://github.com/meng-engine/magent", rev = "128bfacf1e7f2d4217e7d1846bfd10641ccb9c7e" }
-mlibs.image = { git = "https://github.com/meng-engine/mlibs", rev = "520892493aeafb232c926fd48020f79c12c6b4a3" }  # the two pictures that differ, kept
-omui.player = { git = "https://github.com/meng-engine/omui", rev = "eceb1aff7ad675319c158eb394a011d730fb7112" }
-omui.lang.js = { git = "https://github.com/meng-engine/omui", rev = "eceb1aff7ad675319c158eb394a011d730fb7112" }
-omui.lang.ts = { git = "https://github.com/meng-engine/omui", rev = "eceb1aff7ad675319c158eb394a011d730fb7112" }
+mlibs.utils = { git = "https://github.com/meng-engine/mlibs", rev = "79b79ecb01088c548707099871c629c35142f268" }
+meng.agent = { git = "https://github.com/meng-engine/magent", rev = "253b22cf29efc1bc31fe3d88cc171c83502d2eda" }
+mlibs.image = { git = "https://github.com/meng-engine/mlibs", rev = "79b79ecb01088c548707099871c629c35142f268" }  # the two pictures that differ, kept
+omui.player = { git = "https://github.com/meng-engine/omui", rev = "bbc9f01dae240580df654b1d894c25ede2b68eef" }
+omui.lang.js = { git = "https://github.com/meng-engine/omui", rev = "bbc9f01dae240580df654b1d894c25ede2b68eef" }
+omui.lang.ts = { git = "https://github.com/meng-engine/omui", rev = "bbc9f01dae240580df654b1d894c25ede2b68eef" }
 
 [workspace]
 members = [
