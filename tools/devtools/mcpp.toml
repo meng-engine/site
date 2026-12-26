@@ -1,0 +1,38 @@
+# site.devtools — the site's tool (design 2026-12-17 §5.1, D-312): the page as it
+# ships (check site), with the repositories' common commands (mlibs.devtools: the
+# lint, ci and its lanes, govern, api, docs …), as this repository's own program `site-devtools` (`mcpp run` runs no
+# program of a dependency); the system's tool composes its commands.
+[package]
+namespace   = "site"
+name        = "devtools"
+version     = "0.1.0"
+description = "The site's tool: its page checked as it ships, with the repositories' common commands"
+license     = "Apache-2.0"
+repo        = "https://github.com/meng-engine/site"
+
+[package.metadata.openmui]
+primary-module = "*"  # its modules, each a part of the tool (<name>.program, …); none is the package's name
+maturity = "preview"  # its project's label (release plan §2.1): stable, preview or experimental (lint maturity)
+separate = "product: the site's tool"
+kind = "tool"
+agent = { library = "a contributors' tool: its commands are CI's and a person's, its records JSON reports; no subject of its own" }
+
+[targets.site-devtools-core]
+kind = "lib"
+
+[targets.site-devtools]
+kind = "bin"
+main = "src/main.cpp"
+
+[build]
+sources = ["src/*.cppm", "src/*.cpp"]
+
+[dependencies]
+mlibs.devtools = { git = "https://github.com/meng-engine/mlibs", rev = "be0aa312b283c04688712839196469b274e3573e" }  # the common commands; run, repos (a path of this repository in the tree)
+omui.devtools = { git = "https://github.com/meng-engine/omui", rev = "6c02a5bf2ef627acb20d40155d5b62bb34e38993" }  # a real page (browser, cdp, pages) and the steps' support
+nlohmann.json    = "3.12.0"
+mcpplibs.cmdline = "0.7.0"
+mcpplibs.os      = "0.4.24"
+
+[dev-dependencies]
+mcpplibs.mtest = "0.11.7"
