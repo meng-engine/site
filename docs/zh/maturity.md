@@ -14,7 +14,7 @@ omui 0.1 的每个包都在 manifest 里带三种标注之一（`[package.metada
 
 | 项目 | 稳定 | 预览 | 实验 |
 |---|---|---|---|
-| omui | 30 | 11 | 2 |
+| omui | 30 | 13 | 2 |
 | hanim | 3 | 6 | 2 |
 | mrender | 10 | 12 | 1 |
 | meng | 2 | 21 | 4 |
@@ -39,6 +39,8 @@ omui 0.1 的每个包都在 manifest 里带三种标注之一（`[package.metada
 | `omui.accessibility` | [modules/projects/omui/modules/accessibility](https://github.com/meng-engine/omui/blob/main/modules/accessibility) | 稳定 |
 | `omui.accessibility.bridge` | [modules/projects/omui/modules/accessibility/bridge](https://github.com/meng-engine/omui/blob/main/modules/accessibility/bridge) | 稳定 |
 | `omui.agent` | [modules/projects/omui/modules/agent](https://github.com/meng-engine/omui/blob/main/modules/agent) | 稳定 |
+| `omui.app` | [modules/projects/omui/modules/app](https://github.com/meng-engine/omui/blob/main/modules/app) | 预览 |
+| `omui.app.view` | [modules/projects/omui/modules/app/view](https://github.com/meng-engine/omui/blob/main/modules/app/view) | 预览 |
 | `omui.core` | [modules/projects/omui](https://github.com/meng-engine/omui/blob/main/) | 稳定 |
 | `omui.sdk` | [modules/projects/omui/modules/sdk](https://github.com/meng-engine/omui/blob/main/modules/sdk) | 稳定 |
 | `omui.expr` | [modules/projects/omui/modules/expr](https://github.com/meng-engine/omui/blob/main/modules/expr) | 稳定 |

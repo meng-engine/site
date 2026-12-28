@@ -14,7 +14,7 @@ A capability below its package's label is marked in its project's feature table 
 
 | Project | stable | preview | experimental |
 |---|---|---|---|
-| omui | 30 | 11 | 2 |
+| omui | 30 | 13 | 2 |
 | hanim | 3 | 6 | 2 |
 | mrender | 10 | 12 | 1 |
 | meng | 2 | 21 | 4 |
@@ -39,6 +39,8 @@ A capability below its package's label is marked in its project's feature table 
 | `omui.accessibility` | [modules/projects/omui/modules/accessibility](https://github.com/meng-engine/omui/blob/main/modules/accessibility) | stable |
 | `omui.accessibility.bridge` | [modules/projects/omui/modules/accessibility/bridge](https://github.com/meng-engine/omui/blob/main/modules/accessibility/bridge) | stable |
 | `omui.agent` | [modules/projects/omui/modules/agent](https://github.com/meng-engine/omui/blob/main/modules/agent) | stable |
+| `omui.app` | [modules/projects/omui/modules/app](https://github.com/meng-engine/omui/blob/main/modules/app) | preview |
+| `omui.app.view` | [modules/projects/omui/modules/app/view](https://github.com/meng-engine/omui/blob/main/modules/app/view) | preview |
 | `omui.core` | [modules/projects/omui](https://github.com/meng-engine/omui/blob/main/) | stable |
 | `omui.sdk` | [modules/projects/omui/modules/sdk](https://github.com/meng-engine/omui/blob/main/modules/sdk) | stable |
 | `omui.expr` | [modules/projects/omui/modules/expr](https://github.com/meng-engine/omui/blob/main/modules/expr) | stable |
