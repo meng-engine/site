@@ -167,7 +167,8 @@ static UTest cases{"site", [] {
         press.actor = {"person", "visitor", {}};
         expect(eq(host.tree().act(copy_key.front().id, "activate", press).exit_code().value_or(-1), 0));
         settle();
-        const std::string copied = host.runtime().clipboard_text();
+        std::string copied;
+        host.runtime().read_clipboard([&](std::string text) { copied = std::move(text); });
         expect(copied.starts_with("Install omui") && copied.contains("omui connect 7KQ2-M9X4") && copied.contains("describe"))
             << "the link's own code: " << copied;
         expect(shows(host, Role::button, "Copied")) << "waiting";

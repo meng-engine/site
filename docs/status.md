@@ -6,11 +6,11 @@ Preview. The evidence is the page's tests (`tests/page_test.cpp`, `design_test.c
 
 ## Platforms
 
-The Web (published by Pages) and the desktop window. A platform that was not run is not claimed.
+The Web, published at https://meng-engine.github.io/site/ by this repository's `pages.yml` at each push to main, and the desktop window. A platform that was not run is not claimed.
 
 ## Delivery
 
-A cold visit over 20 Mbit/s and 40 ms is held to [delivery.budget.xdef.json](../delivery.budget.xdef.json): bytes before the first frame 1,099,000 B (measured 1,095,935) and in all 1,800,000 B, first contentful paint 1000 ms, first frame 1500 ms, frame p99 at most 17 ms while the design plays, no long frame and no error.
+A cold visit over 20 Mbit/s and 40 ms is held to [delivery.budget.xdef.json](../delivery.budget.xdef.json): bytes before the first frame 1,099,000 B (1,198,159 on 2026-12-28, over) and in all 1,800,000 B (2,670,667, over), first contentful paint 1000 ms, first frame 1500 ms, frame p99 at most 17 ms while the design plays, no long frame and no error.
 
 ## Known limitations
 

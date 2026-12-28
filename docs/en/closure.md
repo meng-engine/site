@@ -7,18 +7,19 @@ Each project's closure checklist (release plan §5.1, gate 3): stable and previe
 | mlibs | stable | ✓ | ✓ | ✓ | ✓ | exempt | ✓ | ✓ | ✓ | ○ | ✓ |
 | mrender | stable | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ○ | ✓ |
 | hanim | stable | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ○ | ✓ |
-| omui | stable | ✓ | ✓ | ✓ | ✓ | ✓ | exempt | ✓ | ○ | ○ | ✓ |
+| omui | stable | ✓ | ○ | ✓ | ✓ | ✓ | exempt | ✓ | ○ | ○ | ✓ |
 | meng | stable | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ○ | ○ | ✓ |
 | gongfu | experimental | ✓ | — | — | ✓ | — | ✓ | — | — | — | ✓ |
 | meng | experimental | ✓ | — | — | ✓ | — | ✓ | — | — | — | ✓ |
 
-51 passed, 7 owed.
+50 passed, 8 owed.
 
 ## Owed
 
 - **mlibs**, 9 independent use: probe features-consumer builds from paths; from published packages once RC3.1 publishes them
 - **mrender**, 9 independent use: probe hanim-play-consumer builds from paths; from published packages once RC3.1 publishes them
 - **hanim**, 9 independent use: no out-of-tree probe (tools/ci/*/mcpp.toml.in)
+- **omui**, 2 API review: 1 stable librar(ies) without api.omui.txt, the first omui.host.desktop
 - **omui**, 8 side by side: no claim in the ledger dated from 2026-11-15
 - **omui**, 9 independent use: probe omui-hanim-consumer builds from paths; from published packages once RC3.1 publishes them
 - **meng**, 8 side by side: no claim in the ledger dated from 2026-11-15

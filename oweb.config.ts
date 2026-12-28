@@ -2,10 +2,10 @@
 // `omui build --web` — and its documents are the minimal documents (oweb's `docs` template: the one corpus 0.1.0
 // checks documents with, D-274), the same files, not a copy:
 //
-//   oweb site.build --site modules/projects/oweb/templates/docs --config site/oweb.config.ts --out <directory>
+//   oweb site.build --site <oweb>/templates/docs --config oweb.config.ts --out <directory>
 //
-// What a configuration states beside the pages is from its own directory: `page` is where the Pages lane puts
-// the built page (target/site).
+// What a configuration states beside the pages is from its own directory: `page` is where the publication
+// (.github/workflows/pages.yml) puts the built page.
 import { defineSite } from "oweb/define";
 
 export default defineSite({
@@ -13,7 +13,7 @@ export default defineSite({
   url: "https://meng-engine.github.io/site/",
   languages: ["en", "zh"],
   routes: [
-    { path: "/", page: "../target/site" },
+    { path: "/", page: "target/site" },
     { path: "/docs/", source: "pages/index.md", title: "Documents" },
     { path: "/start/", source: "pages/start.md" },
     { path: "/ui/", source: "pages/ui.md" },

@@ -14,14 +14,14 @@ omui 0.1 的每个包都在 manifest 里带三种标注之一（`[package.metada
 
 | 项目 | 稳定 | 预览 | 实验 |
 |---|---|---|---|
-| omui | 29 | 9 | 1 |
+| omui | 30 | 11 | 2 |
 | hanim | 3 | 6 | 2 |
-| mrender | 10 | 12 | 0 |
+| mrender | 10 | 12 | 1 |
 | meng | 2 | 21 | 4 |
 | gongfu | 0 | 0 | 6 |
 | mlibs | 35 | 14 | 1 |
 | 例子 | 11 | 0 | 0 |
-| magent | 4 | 0 | 0 |
+| magent | 4 | 0 | 1 |
 | 构建插件（mcpp） | 1 | 0 | 0 |
 | mstudio | 2 | 13 | 3 |
 | oweb | 0 | 5 | 0 |
@@ -29,6 +29,7 @@ omui 0.1 的每个包都在 manifest 里带三种标注之一（`[package.metada
 | 官网 | 0 | 2 | 0 |
 | 仓库测试 | 7 | 2 | 0 |
 | 仓库工具 | 1 | 0 | 0 |
+| workbench | 0 | 4 | 0 |
 
 ### omui
 
@@ -44,7 +45,11 @@ omui 0.1 的每个包都在 manifest 里带三种标注之一（`[package.metada
 | `omui.host.headless` | [modules/projects/omui/modules/host/headless](https://github.com/meng-engine/omui/blob/main/modules/host/headless) | 稳定 |
 | `omui.host.terminal` | [modules/projects/omui/modules/host/terminal](https://github.com/meng-engine/omui/blob/main/modules/host/terminal) | 预览 |
 | `omui.host.android` | [modules/projects/omui/modules/host/android](https://github.com/meng-engine/omui/blob/main/modules/host/android) | 预览 |
+| `omui.host.desktop` | [modules/projects/omui/modules/host/desktop](https://github.com/meng-engine/omui/blob/main/modules/host/desktop) | 稳定 |
+| `omui.host.desktop.cts` | [modules/projects/omui/modules/host/desktop/cts](https://github.com/meng-engine/omui/blob/main/modules/host/desktop/cts) | 预览 |
 | `omui.host.sdl3` | [modules/projects/omui/modules/host/sdl3](https://github.com/meng-engine/omui/blob/main/modules/host/sdl3) | 稳定 |
+| `omui.host.opensal` | [modules/projects/omui/modules/host/opensal](https://github.com/meng-engine/omui/blob/main/modules/host/opensal) | 预览 |
+| `omui.host.opensal.gpu` | [modules/projects/omui/modules/host/opensal/gpu](https://github.com/meng-engine/omui/blob/main/modules/host/opensal/gpu) | 实验 |
 | `omui.host.sdl3.gpu` | [modules/projects/omui/modules/host/sdl3/gpu](https://github.com/meng-engine/omui/blob/main/modules/host/sdl3/gpu) | 稳定 |
 | `omui.host.web` | [modules/projects/omui/modules/host/web](https://github.com/meng-engine/omui/blob/main/modules/host/web) | 稳定 |
 | `omui.native` | [modules/projects/omui/modules/native](https://github.com/meng-engine/omui/blob/main/modules/native) | 稳定 |
@@ -112,6 +117,7 @@ omui 0.1 的每个包都在 manifest 里带三种标注之一（`[package.metada
 | `mrender.asset` | [modules/projects/mrender/modules/asset](https://github.com/meng-engine/mrender/blob/main/modules/asset) | 预览 |
 | `mrender.effect` | [modules/projects/mrender/modules/effect](https://github.com/meng-engine/mrender/blob/main/modules/effect) | 稳定 |
 | `mrender.rhi.sdl` | [modules/projects/mrender/modules/rhi/sdl](https://github.com/meng-engine/mrender/blob/main/modules/rhi/sdl) | 稳定 |
+| `mrender.rhi.vulkan` | [modules/projects/mrender/modules/rhi/vulkan](https://github.com/meng-engine/mrender/blob/main/modules/rhi/vulkan) | 实验 |
 | `mrender.tool` | [modules/projects/mrender/apps/mrender](https://github.com/meng-engine/mrender/blob/main/apps/mrender) | 预览 |
 | `mrender.rhi.webgpu` | [modules/projects/mrender/modules/rhi/webgpu](https://github.com/meng-engine/mrender/blob/main/modules/rhi/webgpu) | 稳定 |
 | `mrender.rhi.webgl` | [modules/projects/mrender/modules/rhi/webgl](https://github.com/meng-engine/mrender/blob/main/modules/rhi/webgl) | 稳定 |
@@ -238,6 +244,7 @@ omui 0.1 的每个包都在 manifest 里带三种标注之一（`[package.metada
 | `meng.agent.control` | [modules/projects/magent/modules/control](https://github.com/meng-engine/magent/blob/main/modules/control) | 稳定 |
 | `meng.agent` | [modules/projects/magent](https://github.com/meng-engine/magent/blob/main/) | 稳定 |
 | `meng.agent.cts` | [modules/projects/magent/modules/cts](https://github.com/meng-engine/magent/blob/main/modules/cts) | 稳定 |
+| `meng.agent.openbus` | [modules/projects/magent/modules/openbus](https://github.com/meng-engine/magent/blob/main/modules/openbus) | 实验 |
 | `meng.agent.devtools` | [modules/projects/magent/tools/devtools](https://github.com/meng-engine/magent/blob/main/tools/devtools) | 稳定 |
 
 ### 构建插件（mcpp）
@@ -324,5 +331,14 @@ omui 0.1 的每个包都在 manifest 里带三种标注之一（`[package.metada
 | 包 | 目录 | 标注 |
 |---|---|---|
 | `mlibs.devtools` | [tools/devtools](https://github.com/meng-engine/mlibs/blob/main/tools/devtools) | 稳定 |
+
+### workbench
+
+| 包 | 目录 | 标注 |
+|---|---|---|
+| `workbench` | [modules/projects/workbench](https://github.com/meng-engine/workbench/blob/main/) | 预览 |
+| `workbench.view` | [modules/projects/workbench/modules/view](https://github.com/meng-engine/workbench/blob/main/modules/view) | 预览 |
+| `workbench.cts` | [modules/projects/workbench/modules/cts](https://github.com/meng-engine/workbench/blob/main/modules/cts) | 预览 |
+| `workbench.devtools` | [modules/projects/workbench/tools/devtools](https://github.com/meng-engine/workbench/blob/main/tools/devtools) | 预览 |
 
 由仓库工具（mlibs.devtools）的 `docs` 命令从每个包的 manifest 生成，不要手改。

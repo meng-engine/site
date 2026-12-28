@@ -2,6 +2,15 @@
 
 What ships in 0.1 labelled experimental (D-199): it builds on every tier-1 platform and one headless check shows that it holds, but it is short of its own target, which stands. Nothing stable or preview depends on it. Each entry is its README's Experimental section: the target, where it is now, the gap, its limits and what graduates it to preview.
 
+## omui.host.opensal.gpu
+
+Packages: `omui.host.opensal.gpu` · [README](https://github.com/meng-engine/omui/blob/main/modules/host/opensal/gpu/README.md)
+
+- **Target**: the frame and first-frame times of [`omui.host.sdl3.gpu`](https://github.com/meng-engine/omui/blob/main/modules/host/sdl3/gpu) on the same machine.
+- **Gap**: neither time is measured yet.
+- **Limits**: a picture reaches whoever shows it through memory both map, written by the card; a picture that stays with the card is openhal's to describe yet. A desktop that is started anew gets the CPU's pictures.
+- **Graduation to preview**: the frame and first-frame measurements are at that goal on Linux, and one image draws by it on three systems.
+
 ## omui.reflect
 
 Packages: `omui.reflect` · [README](https://github.com/meng-engine/omui/blob/main/modules/reflect/README.md)
@@ -31,6 +40,16 @@ Packages: `sunrisepeak.hanim.math` · [README](https://github.com/Sunrisepeak/ha
 - **Gap**: no labels on the axes yet; no 3D; no document kind in the studio (F7); a term that moves to another address (beyond a group of one becoming a group) fades instead of moving.
 - **Limits**: a curve's tolerance is checked at its probes (a quarter, 0.38, the middle, three quarters of each chord), not proved; an arrow is a part (a field of 4096 at most).
 - **Graduation to preview**: formulas and labels, the studio's `graph` documents, a second consumer.
+
+## mrender/rhi/vulkan
+
+Packages: `mrender.rhi.vulkan` · [README](https://github.com/meng-engine/mrender/blob/main/modules/rhi/vulkan/README.md)
+
+- **Target**: the default on Linux and Windows once it is ahead of SDL_GPU by measurement, and the only one in an image.
+- **Now**: the suites of `mlibs.rhi` and `mrender` pass, and its pictures are those of [sdl](https://github.com/meng-engine/mrender/blob/main/modules/rhi/sdl) on the same card, byte for byte.
+- **Gap**: macOS by MoltenVK is not tried; no picture is shared between devices.
+- **Limits**: Vulkan 1.3 with the features the suites use; one queue; a window is given by whoever makes its surface.
+- **Graduation to preview**: a program on each of the four systems draws by it, and its frame and first-frame times are not above SDL_GPU's.
 
 ## meng.particles
 
@@ -91,6 +110,15 @@ Packages: `mlibs.shape` · [README](https://github.com/meng-engine/mlibs/blob/ma
 - **Gap**: no reference dimension (one measured and shown, not solved for). Meng Studio's parts ([mstudio.part](https://github.com/meng-engine/mstudio/blob/main/modules/part)) keep these as `part@1` documents, with an operation catalog and a viewport that picks faces by name.
 - **Limits**: one thickness for the whole part; no solids combined with one another, fillets, chamfers, NURBS, assemblies or drawings (a kernel's, to come through `geom::Shape`); sketches draw lines, arcs and circles, Béziers come only as regions; a conflict is found by leaving constraints out in turn, so naming it takes several solves for each constraint of the part; that constraints cannot all hold is told by the solves not getting there from any of their starts, not proved.
 - **Graduation to preview**: a second consumer besides Meng Studio's parts, and reference dimensions.
+
+## meng.agent.openbus
+
+Packages: `meng.agent.openbus` · [README](https://github.com/meng-engine/magent/blob/main/modules/openbus/README.md)
+
+- **Target**: a program that has an endpoint is on the bus of Luban OS with one line, and found there by what it speaks.
+- **Gap**: no program of Luban OS offers itself by it yet.
+- **Limits**: a subject that says something without being asked (a change, a question) is asked again for it; the bus's own subscriptions are not used.
+- **Graduation to preview**: a desktop and an application offer themselves in a run of Luban OS, and the same tasks pass there as at an endpoint.
 
 ## mstudio.part — parts designed in Meng Studio: a constrained sketch and a thickness, by people and agents alike
 

@@ -7,18 +7,19 @@
 | mlibs | stable | ✓ | ✓ | ✓ | ✓ | 例外 | ✓ | ✓ | ✓ | ○ | ✓ |
 | mrender | stable | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ○ | ✓ |
 | hanim | stable | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ○ | ✓ |
-| omui | stable | ✓ | ✓ | ✓ | ✓ | ✓ | 例外 | ✓ | ○ | ○ | ✓ |
+| omui | stable | ✓ | ○ | ✓ | ✓ | ✓ | 例外 | ✓ | ○ | ○ | ✓ |
 | meng | stable | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ○ | ○ | ✓ |
 | gongfu | experimental | ✓ | — | — | ✓ | — | ✓ | — | — | — | ✓ |
 | meng | experimental | ✓ | — | — | ✓ | — | ✓ | — | — | — | ✓ |
 
-通过 51 项，欠 7 项。
+通过 50 项，欠 8 项。
 
 ## 欠着的
 
 - **mlibs**, 9 独立消费: probe features-consumer builds from paths; from published packages once RC3.1 publishes them
 - **mrender**, 9 独立消费: probe hanim-play-consumer builds from paths; from published packages once RC3.1 publishes them
 - **hanim**, 9 独立消费: no out-of-tree probe (tools/ci/*/mcpp.toml.in)
+- **omui**, 2 API 复查: 1 stable librar(ies) without api.omui.txt, the first omui.host.desktop
 - **omui**, 8 并排对照: no claim in the ledger dated from 2026-11-15
 - **omui**, 9 独立消费: probe omui-hanim-consumer builds from paths; from published packages once RC3.1 publishes them
 - **meng**, 8 并排对照: no claim in the ledger dated from 2026-11-15

@@ -2,6 +2,15 @@
 
 0.1 里标为实验、随发布提供的部分（D-199）：一级平台都能构建，一条无头验证说明它成立，但离它自己的目标还有差距，目标不降。稳定与预览的包不依赖它。每一条是该模块 README 的 Experimental 一节（英文原文）：目标、现状、差距、局限，以及到预览的毕业条件。
 
+## omui.host.opensal.gpu
+
+包：`omui.host.opensal.gpu` · [README](https://github.com/meng-engine/omui/blob/main/modules/host/opensal/gpu/README.md)
+
+- **目标**：the frame and first-frame times of [`omui.host.sdl3.gpu`](https://github.com/meng-engine/omui/blob/main/modules/host/sdl3/gpu) on the same machine.
+- **差距**：neither time is measured yet.
+- **局限**：a picture reaches whoever shows it through memory both map, written by the card; a picture that stays with the card is openhal's to describe yet. A desktop that is started anew gets the CPU's pictures.
+- **毕业条件**：the frame and first-frame measurements are at that goal on Linux, and one image draws by it on three systems.
+
 ## omui.reflect
 
 包：`omui.reflect` · [README](https://github.com/meng-engine/omui/blob/main/modules/reflect/README.md)
@@ -31,6 +40,16 @@
 - **差距**：no labels on the axes yet; no 3D; no document kind in the studio (F7); a term that moves to another address (beyond a group of one becoming a group) fades instead of moving.
 - **局限**：a curve's tolerance is checked at its probes (a quarter, 0.38, the middle, three quarters of each chord), not proved; an arrow is a part (a field of 4096 at most).
 - **毕业条件**：formulas and labels, the studio's `graph` documents, a second consumer.
+
+## mrender/rhi/vulkan
+
+包：`mrender.rhi.vulkan` · [README](https://github.com/meng-engine/mrender/blob/main/modules/rhi/vulkan/README.md)
+
+- **目标**：the default on Linux and Windows once it is ahead of SDL_GPU by measurement, and the only one in an image.
+- **现状**：the suites of `mlibs.rhi` and `mrender` pass, and its pictures are those of [sdl](https://github.com/meng-engine/mrender/blob/main/modules/rhi/sdl) on the same card, byte for byte.
+- **差距**：macOS by MoltenVK is not tried; no picture is shared between devices.
+- **局限**：Vulkan 1.3 with the features the suites use; one queue; a window is given by whoever makes its surface.
+- **毕业条件**：a program on each of the four systems draws by it, and its frame and first-frame times are not above SDL_GPU's.
 
 ## meng.particles
 
@@ -91,6 +110,15 @@
 - **差距**：no reference dimension (one measured and shown, not solved for). Meng Studio's parts ([mstudio.part](https://github.com/meng-engine/mstudio/blob/main/modules/part)) keep these as `part@1` documents, with an operation catalog and a viewport that picks faces by name.
 - **局限**：one thickness for the whole part; no solids combined with one another, fillets, chamfers, NURBS, assemblies or drawings (a kernel's, to come through `geom::Shape`); sketches draw lines, arcs and circles, Béziers come only as regions; a conflict is found by leaving constraints out in turn, so naming it takes several solves for each constraint of the part; that constraints cannot all hold is told by the solves not getting there from any of their starts, not proved.
 - **毕业条件**：a second consumer besides Meng Studio's parts, and reference dimensions.
+
+## meng.agent.openbus
+
+包：`meng.agent.openbus` · [README](https://github.com/meng-engine/magent/blob/main/modules/openbus/README.md)
+
+- **目标**：a program that has an endpoint is on the bus of Luban OS with one line, and found there by what it speaks.
+- **差距**：no program of Luban OS offers itself by it yet.
+- **局限**：a subject that says something without being asked (a change, a question) is asked again for it; the bus's own subscriptions are not used.
+- **毕业条件**：a desktop and an application offer themselves in a run of Luban OS, and the same tasks pass there as at an endpoint.
 
 ## mstudio.part — parts designed in Meng Studio: a constrained sketch and a thickness, by people and agents alike
 
