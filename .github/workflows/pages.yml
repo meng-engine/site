@@ -57,7 +57,8 @@ jobs:
           "$OMUI" build --web
           rm -rf target/site
           cp -r "$(dirname "$(ls -t target/.build-mcpp/out/*/site/toy/site/index.html | head -1)")" target/site
-          cp "$(find target/wasm32-emscripten -name site.js.symbols | head -1)" target/site.symbols
+          # The names staged with the program that was packed: those in the build directory may be of a later link.
+          cp "$(find target/dist -name site.js.symbols | head -1)" target/site.symbols
       - name: Its program cut in two by what its first screen runs
         run: (cd ../omui && mcpp run omui-devtools -p tools/devtools --profile ci -- page split "$GITHUB_WORKSPACE/target/site" --names "$GITHUB_WORKSPACE/target/site.symbols")
       - name: The visitor's path — Live Design, Copy, the visitor's agent connected through omui connect, the bridge gone
