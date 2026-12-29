@@ -7,6 +7,7 @@
 | 写法 | 适合 | 示例 |
 |---|---|---|
 | TypeScript | 大多数应用：改了就生效，不用重新编译 | [02](https://github.com/meng-engine/omui/blob/main/examples/02-hello-ts)、[06](https://github.com/meng-engine/omui/blob/main/examples/06-theming) |
+| TypeScript，用 `view(…)` 导出 | 由别的程序显示的界面：插件的位置、卡片、桌面的一部分；载入时求值一次 | [tally](https://github.com/meng-engine/omui/blob/main/modules/app/examples/tally) |
 | C++ | 性能敏感的部分、自己的原生模块 | [01](https://github.com/meng-engine/omui/blob/main/examples/01-hello-im)、[03](https://github.com/meng-engine/omui/blob/main/examples/03-counter) |
 | 视图文档（JSON） | 由工具或 Agent 生成的界面 | [12](https://github.com/meng-engine/omui/blob/main/examples/12-notes) |
 
