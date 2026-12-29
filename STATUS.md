@@ -15,6 +15,6 @@ This repository's open tasks and reds, at most 200 lines; a row a task (at most 
 
 ## Reds
 
-- **148** (the site's one page over the size budget): open (half). Before its first frame 1,190,677 B (≤ 1.2 MB; 1,374,144 at 1a030e10), first frame 793 ms; fonts −111 kB, no RTTI −25, LTO −24, HarfBuzz −20; `transfer.total` 2,465,715 B (≤ 1.8 MB: the deferred half, whole faces on demand); D-247's 1.1 MB is 89 kB off.
-- **180** (Pages: the path fails "while it waits, the O breathes" on CI, five identical frames): open; here 27 of 27 pass. Lead: CI's software frames during the show let the frame governor lower motion, and a waiting page draws no frames to raise it.
-- **181** (the show's sound in a browser is up to 40.0 ms from the show; bar a frame, 16.7 ms): open; the `<audio>` element's clock is coarse; lead: pace the element by a smoothed estimate of its clock.
+- **148** (the site's one page over the size budget): open. Before its first frame 1,198,159 B (budget 1,099,000; 1,095,935 on 2026-12-23, the growth not attributed), first frame 895 ms; `transfer.total` 2,670,667 B (≤ 1.8 MB: the deferred half, whole faces on demand). Measured 2026-12-28.
+- **180** (the path's "while it waits, the O breathes", five identical pictures): open; on CI and on a busy machine. Lead, read in the code: the frame governor lowers motion while frames are dear and raises it after 300 cheap ones, and a page at rest draws none. Reported by `pages.yml`, not held.
+- **181** (the show's sound in a browser is up to 40.0 ms (52.7 on a busy machine) from the show; bar a frame, 16.7 ms): open; the `<audio>` element's clock is coarse; lead: pace the element by a smoothed estimate of its clock.

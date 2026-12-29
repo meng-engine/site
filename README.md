@@ -35,13 +35,13 @@ The page serves omui's endpoint: `page.state`, the semantic tree, captures; afte
 
 ## Status
 
-Preview. Platforms: the Web and the desktop window. More in [docs/status.md](docs/status.md).
+Preview, published at <https://meng-engine.github.io/site/>. Platforms: the Web and the desktop window. More in [docs/status.md](docs/status.md).
 
 ### Known limitations
 
-- **Size before the first frame** (foundation): 1,095,935 B, within its budget of 1,099,000 B; first frame 800 ms (red 148).
-- **The show's sound in a browser** (foundation): up to 40.0 ms from the show against a frame, 16.7 ms (red 181).
-- **The check of the breathing circle** (application): fails on CI's software frames, 27 of 27 pass locally (red 180).
+- **Size before the first frame** (foundation): 1,198,159 B, over its budget of 1,099,000 B; first frame 895 ms (2026-12-28, red 148).
+- **The show's sound in a browser** (foundation): up to 52.7 ms from the show against a frame, 16.7 ms (red 181).
+- **The breathing circle on a slow machine** (foundation): after frames missed their budget the waiting page can stay still (red 180).
 
 ## In the system
 

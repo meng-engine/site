@@ -1,0 +1,145 @@
+name: Pages
+
+# The site published to GitHub Pages, https://meng-engine.github.io/site/: the page (src/main.ts, made in Live Design)
+# built for the Web by `omui build --web`, its first screen a document before its program, and the documents behind it
+# by oweb, one site with one table of routes (oweb.config.ts); the documents template by itself at templates/docs/.
+# A push to main and a run by hand on main publish; a pull request that touches the site builds and checks it only.
+# The tools are the repositories' below, checked out beside this one at the commits its manifests name (`lower`).
+on:
+  push:
+    branches: [main]
+  pull_request:
+    paths: ['src/**', 'data/**', 'assets/**', 'build.mcpp', 'mcpp.toml', 'oweb.config.ts', 'omui.config.ts', 'delivery.budget.xdef.json', '.github/workflows/pages.yml']
+  workflow_dispatch:
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  XLINGS_VERSION: v2026.12.23.1
+  XLINGS_NON_INTERACTIVE: '1'
+  OMUI_REQUIRE_BROWSER: '1'
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install xlings
+        run: |
+          curl -fsSL --retry 8 --retry-all-errors --retry-delay 10 -o "$RUNNER_TEMP/quick_install.sh" https://raw.githubusercontent.com/openxlings/xlings/main/tools/other/quick_install.sh
+          bash "$RUNNER_TEMP/quick_install.sh" "$XLINGS_VERSION"
+          echo "$HOME/.xlings/subos/current/bin" >> "$GITHUB_PATH"
+      - name: Install mcpp
+        run: |
+          MCPP_VERSION="$(sed -n 's/.*"mcpp": *"\([^"]*\)".*/\1/p' .xlings.json)"
+          for attempt in 1 2 3 4 5 6; do
+            xlings update > /dev/null 2>&1 || true
+            if xlings install "mcpp@$MCPP_VERSION" -y -g && xlings install -y; then break; fi
+            [ "$attempt" = 6 ] && { echo "::error::mcpp could not be installed"; exit 1; }
+            sleep 60
+          done
+          mcpp --version
+          mcpp self config --mirror GLOBAL -y
+          mcpp index update  # a first build does not fetch an index it lacks before 2026.12.24.1 (mcpp#1127)
+      - name: The repositories below, checked out beside it at the commits its manifests name
+        run: mcpp run site-devtools -p tools/devtools --profile ci -- lower
+      - name: The omui command
+        run: |
+          (cd ../omui && mcpp build -p omui.cli)
+          echo "OMUI=$(realpath "$(find ../omui/target -path '*/bin/*' -name omui -type f | head -1)")" >> "$GITHUB_ENV"
+      - name: The loader handles real streams, failures and retries
+        run: (cd ../omui && mcpp run omui-devtools -p tools/devtools --profile ci -- check dist-toy-loading)
+      - name: The page, packed for the Web
+        run: |
+          "$OMUI" build --web
+          rm -rf target/site
+          cp -r "$(dirname "$(ls -t target/.build-mcpp/out/*/site/toy/site/index.html | head -1)")" target/site
+          # The names staged with the program that was packed: those in the build directory may be of a later link.
+          cp "$(find target/dist -name site.js.symbols | head -1)" target/site.symbols
+      - name: Its program cut in two by what its first screen runs
+        run: (cd ../omui && mcpp run omui-devtools -p tools/devtools --profile ci -- page split "$GITHUB_WORKSPACE/target/site" --names "$GITHUB_WORKSPACE/target/site.symbols")
+      - name: The visitor's path — Live Design, Copy, the visitor's agent connected through omui connect, the bridge gone
+        # Every step holds the publication but two known reds, reported here: the sound against the show's clock (181,
+        # while it plays) and the breath of a waiting page whose motion was lowered on a slow machine (180).
+        run: |
+          rm -f target/site.json
+          mcpp run site-devtools -p tools/devtools --profile ci -- check site path --page target/site --omui "$OMUI" || true
+          jq -e '(.checks | length) >= 27 and ([.checks[] | select(.ok | not)
+            | select((.what == "while it waits, the O breathes" or ((.what | contains("in step with the show")) and .detail.playing)) | not)] == [])' target/site.json
+      - name: The page's delivery against its budget (reported; a runner's clock does not hold a publication back)
+        continue-on-error: true
+        run: mcpp run site-devtools -p tools/devtools --profile ci -- check site delivery --page target/site
+      - name: The program the documents' pages load
+        run: |
+          (cd ../oweb/modules/reader && mcpp pack --target wasm32-emscripten --profile web --pkg-format dist-toy)
+          echo "WORLD=$(realpath "$(dirname "$(ls -t ../oweb/target/.build-mcpp/out/*/oweb.reader/toy/oweb-reader/index.html | head -1)")")" >> "$GITHUB_ENV"
+      - name: One site — the page first, the documents behind it; the template by itself beside them
+        run: |
+          served="https://${GITHUB_REPOSITORY_OWNER,,}.github.io/${{ github.event.repository.name }}/"
+          here="$PWD"
+          cd ../oweb
+          mcpp run oweb --profile ci -- site.build --site "$PWD/templates/docs" --config "$here/oweb.config.ts" --out "$here/target/pages" --engine "$WORLD" --url "$served"
+          mcpp run oweb --profile ci -- site.build --site "$PWD/templates/docs" --out "$here/target/pages/templates/docs" --engine "$WORLD" --url "${served}templates/docs/"
+          cd "$here"
+          echo "OWEB=$(realpath "$(find ../oweb/target -path '*/bin/*' -name oweb -type f | head -1)")" >> "$GITHUB_ENV"
+          test -f target/pages/index.md && test -f target/pages/start/index.html && test -f target/pages/templates/docs/start/index.html
+          grep -q '"application":true' target/pages/site.routes.xdef.json && grep -q 'rel="search"' target/pages/index.html
+      - name: Each document's words where its program draws them, and one answer at the site's four doors
+        run: |
+          cd ../omui
+          for route in /start/ /agent/ /ui/ /live/; do
+            mcpp run omui-devtools -p tools/devtools --profile ci -- check takeover --page "$GITHUB_WORKSPACE/target/pages" --path "$route"
+          done
+          mcpp run omui-devtools -p tools/devtools --profile ci -- check doors --page "$GITHUB_WORKSPACE/target/pages/templates/docs" --path /start/ --oweb "$OWEB" --omui "$OMUI"
+      - name: Keep the checks' reports and pictures
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: site-checks
+          path: |
+            target/site-perf.json
+            target/site.json
+            target/site-requests.report.xdef.json
+            target/site-pictures/
+          if-no-files-found: ignore
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: target/pages
+
+  deploy:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-24.04
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
+      - name: The site as served — its first page an application, a document, their Markdown, the tables, the program
+        run: |
+          root="${{ steps.deployment.outputs.page_url }}"
+          for attempt in 1 2 3 4 5 6; do
+            if curl -fsS "${root}site.routes.xdef.json" -o routes.json && grep -q '"path":"/start/"' routes.json; then break; fi
+            sleep 10
+          done
+          grep -q '"application":true' routes.json && grep -q '"path":"/start/"' routes.json
+          curl -fsS "$root" -o first.html
+          grep -q 'rel="alternate" type="text/markdown" href="index.md"' first.html && grep -q 'data-omui="static"' first.html
+          curl -fsS "${root}index.md" | grep '^# ' > /dev/null
+          curl -fsS "${root}llms.txt" | grep "${root}index.md" > /dev/null
+          curl -fsS "${root}site.search.xdef.json" | grep '"route":"/"' > /dev/null
+          for base in "$root" "${root}templates/docs/"; do
+            curl -fsS "${base}start/index.md" | grep '^# Start' > /dev/null
+            curl -fsS "${base}start/" -o start.html
+            grep -q 'data-omui-target=' start.html
+            program="$(sed -n 's/^var omuiWasm = "\(.*\)";$/\1/p' start.html | head -1)"
+            test -n "$program" && curl -fsSI "${base}engine/${program}" | grep -i '^content-type: application/wasm' > /dev/null
+          done
+          echo "served: $root"

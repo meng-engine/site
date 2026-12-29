@@ -14,14 +14,14 @@ A capability below its package's label is marked in its project's feature table 
 
 | Project | stable | preview | experimental |
 |---|---|---|---|
-| omui | 29 | 9 | 1 |
+| omui | 30 | 14 | 2 |
 | hanim | 3 | 6 | 2 |
-| mrender | 10 | 12 | 0 |
+| mrender | 10 | 12 | 1 |
 | meng | 2 | 21 | 4 |
 | gongfu | 0 | 0 | 6 |
 | mlibs | 35 | 14 | 1 |
 | examples | 11 | 0 | 0 |
-| magent | 4 | 0 | 0 |
+| magent | 4 | 0 | 1 |
 | build plugins (mcpp) | 1 | 0 | 0 |
 | mstudio | 2 | 13 | 3 |
 | oweb | 0 | 5 | 0 |
@@ -29,6 +29,7 @@ A capability below its package's label is marked in its project's feature table 
 | site | 0 | 2 | 0 |
 | repository tests | 7 | 2 | 0 |
 | repository tools | 1 | 0 | 0 |
+| workbench | 0 | 4 | 0 |
 
 ### omui
 
@@ -38,13 +39,19 @@ A capability below its package's label is marked in its project's feature table 
 | `omui.accessibility` | [modules/projects/omui/modules/accessibility](https://github.com/meng-engine/omui/blob/main/modules/accessibility) | stable |
 | `omui.accessibility.bridge` | [modules/projects/omui/modules/accessibility/bridge](https://github.com/meng-engine/omui/blob/main/modules/accessibility/bridge) | stable |
 | `omui.agent` | [modules/projects/omui/modules/agent](https://github.com/meng-engine/omui/blob/main/modules/agent) | stable |
+| `omui.app` | [modules/projects/omui/modules/app](https://github.com/meng-engine/omui/blob/main/modules/app) | preview |
+| `omui.app.view` | [modules/projects/omui/modules/app/view](https://github.com/meng-engine/omui/blob/main/modules/app/view) | preview |
 | `omui.core` | [modules/projects/omui](https://github.com/meng-engine/omui/blob/main/) | stable |
 | `omui.sdk` | [modules/projects/omui/modules/sdk](https://github.com/meng-engine/omui/blob/main/modules/sdk) | stable |
 | `omui.expr` | [modules/projects/omui/modules/expr](https://github.com/meng-engine/omui/blob/main/modules/expr) | stable |
 | `omui.host.headless` | [modules/projects/omui/modules/host/headless](https://github.com/meng-engine/omui/blob/main/modules/host/headless) | stable |
 | `omui.host.terminal` | [modules/projects/omui/modules/host/terminal](https://github.com/meng-engine/omui/blob/main/modules/host/terminal) | preview |
 | `omui.host.android` | [modules/projects/omui/modules/host/android](https://github.com/meng-engine/omui/blob/main/modules/host/android) | preview |
+| `omui.host.desktop` | [modules/projects/omui/modules/host/desktop](https://github.com/meng-engine/omui/blob/main/modules/host/desktop) | stable |
+| `omui.host.desktop.cts` | [modules/projects/omui/modules/host/desktop/cts](https://github.com/meng-engine/omui/blob/main/modules/host/desktop/cts) | preview |
 | `omui.host.sdl3` | [modules/projects/omui/modules/host/sdl3](https://github.com/meng-engine/omui/blob/main/modules/host/sdl3) | stable |
+| `omui.host.opensal` | [modules/projects/omui/modules/host/opensal](https://github.com/meng-engine/omui/blob/main/modules/host/opensal) | preview |
+| `omui.host.opensal.gpu` | [modules/projects/omui/modules/host/opensal/gpu](https://github.com/meng-engine/omui/blob/main/modules/host/opensal/gpu) | experimental |
 | `omui.host.sdl3.gpu` | [modules/projects/omui/modules/host/sdl3/gpu](https://github.com/meng-engine/omui/blob/main/modules/host/sdl3/gpu) | stable |
 | `omui.host.web` | [modules/projects/omui/modules/host/web](https://github.com/meng-engine/omui/blob/main/modules/host/web) | stable |
 | `omui.native` | [modules/projects/omui/modules/native](https://github.com/meng-engine/omui/blob/main/modules/native) | stable |
@@ -56,6 +63,7 @@ A capability below its package's label is marked in its project's feature table 
 | `omui.ui.base` | [modules/projects/omui/modules/components/base](https://github.com/meng-engine/omui/blob/main/modules/components/base) | stable |
 | `omui.ui.canvas` | [modules/projects/omui/modules/components/canvas](https://github.com/meng-engine/omui/blob/main/modules/components/canvas) | stable |
 | `omui.ui.curve` | [modules/projects/omui/modules/components/curve](https://github.com/meng-engine/omui/blob/main/modules/components/curve) | preview |
+| `omui.ui.text_grid` | [modules/projects/omui/modules/components/text_grid](https://github.com/meng-engine/omui/blob/main/modules/components/text_grid) | preview |
 | `omui.ui.graph` | [modules/projects/omui/modules/components/graph](https://github.com/meng-engine/omui/blob/main/modules/components/graph) | preview |
 | `omui.ui.viewport` | [modules/projects/omui/modules/components/viewport](https://github.com/meng-engine/omui/blob/main/modules/components/viewport) | preview |
 | `omui.ui.manipulate` | [modules/projects/omui/modules/components/manipulate](https://github.com/meng-engine/omui/blob/main/modules/components/manipulate) | preview |
@@ -112,6 +120,7 @@ A capability below its package's label is marked in its project's feature table 
 | `mrender.asset` | [modules/projects/mrender/modules/asset](https://github.com/meng-engine/mrender/blob/main/modules/asset) | preview |
 | `mrender.effect` | [modules/projects/mrender/modules/effect](https://github.com/meng-engine/mrender/blob/main/modules/effect) | stable |
 | `mrender.rhi.sdl` | [modules/projects/mrender/modules/rhi/sdl](https://github.com/meng-engine/mrender/blob/main/modules/rhi/sdl) | stable |
+| `mrender.rhi.vulkan` | [modules/projects/mrender/modules/rhi/vulkan](https://github.com/meng-engine/mrender/blob/main/modules/rhi/vulkan) | experimental |
 | `mrender.tool` | [modules/projects/mrender/apps/mrender](https://github.com/meng-engine/mrender/blob/main/apps/mrender) | preview |
 | `mrender.rhi.webgpu` | [modules/projects/mrender/modules/rhi/webgpu](https://github.com/meng-engine/mrender/blob/main/modules/rhi/webgpu) | stable |
 | `mrender.rhi.webgl` | [modules/projects/mrender/modules/rhi/webgl](https://github.com/meng-engine/mrender/blob/main/modules/rhi/webgl) | stable |
@@ -238,6 +247,7 @@ A capability below its package's label is marked in its project's feature table 
 | `meng.agent.control` | [modules/projects/magent/modules/control](https://github.com/meng-engine/magent/blob/main/modules/control) | stable |
 | `meng.agent` | [modules/projects/magent](https://github.com/meng-engine/magent/blob/main/) | stable |
 | `meng.agent.cts` | [modules/projects/magent/modules/cts](https://github.com/meng-engine/magent/blob/main/modules/cts) | stable |
+| `meng.agent.openbus` | [modules/projects/magent/modules/openbus](https://github.com/meng-engine/magent/blob/main/modules/openbus) | experimental |
 | `meng.agent.devtools` | [modules/projects/magent/tools/devtools](https://github.com/meng-engine/magent/blob/main/tools/devtools) | stable |
 
 ### build plugins (mcpp)
@@ -324,5 +334,14 @@ A capability below its package's label is marked in its project's feature table 
 | Package | Directory | Label |
 |---|---|---|
 | `mlibs.devtools` | [tools/devtools](https://github.com/meng-engine/mlibs/blob/main/tools/devtools) | stable |
+
+### workbench
+
+| Package | Directory | Label |
+|---|---|---|
+| `workbench` | [modules/projects/workbench](https://github.com/meng-engine/workbench/blob/main/) | preview |
+| `workbench.view` | [modules/projects/workbench/modules/view](https://github.com/meng-engine/workbench/blob/main/modules/view) | preview |
+| `workbench.cts` | [modules/projects/workbench/modules/cts](https://github.com/meng-engine/workbench/blob/main/modules/cts) | preview |
+| `workbench.devtools` | [modules/projects/workbench/tools/devtools](https://github.com/meng-engine/workbench/blob/main/tools/devtools) | preview |
 
 Generated by the `docs` command of the repositories' tool (mlibs.devtools) from every package's manifest; do not edit.
