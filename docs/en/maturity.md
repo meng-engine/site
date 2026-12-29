@@ -14,7 +14,7 @@ A capability below its package's label is marked in its project's feature table 
 
 | Project | stable | preview | experimental |
 |---|---|---|---|
-| omui | 30 | 13 | 2 |
+| omui | 30 | 14 | 2 |
 | hanim | 3 | 6 | 2 |
 | mrender | 10 | 12 | 1 |
 | meng | 2 | 21 | 4 |
@@ -63,6 +63,7 @@ A capability below its package's label is marked in its project's feature table 
 | `omui.ui.base` | [modules/projects/omui/modules/components/base](https://github.com/meng-engine/omui/blob/main/modules/components/base) | stable |
 | `omui.ui.canvas` | [modules/projects/omui/modules/components/canvas](https://github.com/meng-engine/omui/blob/main/modules/components/canvas) | stable |
 | `omui.ui.curve` | [modules/projects/omui/modules/components/curve](https://github.com/meng-engine/omui/blob/main/modules/components/curve) | preview |
+| `omui.ui.text_grid` | [modules/projects/omui/modules/components/text_grid](https://github.com/meng-engine/omui/blob/main/modules/components/text_grid) | preview |
 | `omui.ui.graph` | [modules/projects/omui/modules/components/graph](https://github.com/meng-engine/omui/blob/main/modules/components/graph) | preview |
 | `omui.ui.viewport` | [modules/projects/omui/modules/components/viewport](https://github.com/meng-engine/omui/blob/main/modules/components/viewport) | preview |
 | `omui.ui.manipulate` | [modules/projects/omui/modules/components/manipulate](https://github.com/meng-engine/omui/blob/main/modules/components/manipulate) | preview |
