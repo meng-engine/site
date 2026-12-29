@@ -84,6 +84,7 @@ jobs:
           mcpp run oweb --profile ci -- site.build --site "$PWD/templates/docs" --config "$here/oweb.config.ts" --out "$here/target/pages" --engine "$WORLD" --url "$served"
           mcpp run oweb --profile ci -- site.build --site "$PWD/templates/docs" --out "$here/target/pages/templates/docs" --engine "$WORLD" --url "${served}templates/docs/"
           cd "$here"
+          echo "OWEB=$(realpath "$(find ../oweb/target -path '*/bin/*' -name oweb -type f | head -1)")" >> "$GITHUB_ENV"
           test -f target/pages/index.md && test -f target/pages/start/index.html && test -f target/pages/templates/docs/start/index.html
           grep -q '"application":true' target/pages/site.routes.xdef.json && grep -q 'rel="search"' target/pages/index.html
       - name: Each document's words where its program draws them, and one answer at the site's four doors
@@ -92,7 +93,7 @@ jobs:
           for route in /start/ /agent/ /ui/ /live/; do
             mcpp run omui-devtools -p tools/devtools --profile ci -- check takeover --page "$GITHUB_WORKSPACE/target/pages" --path "$route"
           done
-          mcpp run omui-devtools -p tools/devtools --profile ci -- check doors --page "$GITHUB_WORKSPACE/target/pages/templates/docs" --path /start/
+          mcpp run omui-devtools -p tools/devtools --profile ci -- check doors --page "$GITHUB_WORKSPACE/target/pages/templates/docs" --path /start/ --oweb "$OWEB" --omui "$OMUI"
       - name: Keep the checks' reports and pictures
         if: always()
         uses: actions/upload-artifact@v4
