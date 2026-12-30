@@ -72,7 +72,7 @@ The count in the window went up by one. The agent used the button you use, not a
 
 ## 5. As it ships: data on a shared runtime
 
-A TypeScript application is data: its `mcpp.toml`, `omui.config.ts` and `app/`, a few kilobytes. Its manifest says what it needs of a runtime in `[package.metadata.openmui.runtime]`: `openmui = "0.5"`, the specification its scripts are written against; `needs = ["agent"]`, the capabilities it uses (`agent`, `generate`, `gpu`, `accessibility-bridge`); and, only if it must, one runtime exactly, `runtime = "=0.1.0"`. The template writes the first.
+A TypeScript application is data: its `mcpp.toml`, `omui.config.ts` and `app/`, a few kilobytes. Its manifest says what it needs of a runtime in `[package.metadata.openmui.runtime]`: `openmui = "0.6"`, the specification its scripts are written against; `needs = ["agent"]`, the capabilities it uses (`agent`, `generate`, `gpu`, `accessibility-bridge`); and, only if it must, one runtime exactly, `runtime = "=0.1.0"`. The template writes the first.
 
 `omui-launch` reads no TOML: it reads `mcpp.toml.json`, the manifest as JSON beside `mcpp.toml`, which `omui run` and `omui package` write. An application shipped as data carries it. After a change of `mcpp.toml`, run one of the two before starting `omui-launch` by hand, so that it reads the new declaration. `omui package` packs the application beside its program (the template's `[pack] include`: `mcpp.toml`, the snapshot, `omui.config.ts`, `app/`), and the packaged program runs that application wherever it is started.
 

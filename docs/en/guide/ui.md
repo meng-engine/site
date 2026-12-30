@@ -7,6 +7,7 @@ An interface is a tree: each node has a role, a name, a value, states and the ac
 | Way | Suits | Examples |
 |---|---|---|
 | TypeScript | most applications: a change shows at once, nothing is rebuilt | [02](https://github.com/meng-engine/omui/blob/main/examples/02-hello-ts), [06](https://github.com/meng-engine/omui/blob/main/examples/06-theming) |
+| TypeScript, exported by `view(…)` | an interface another program shows: a plugin's place, a card, a part of the desktop; evaluated once as it is loaded | [tally](https://github.com/meng-engine/omui/blob/main/modules/app/examples/tally) |
 | C++ | what must be fast; your own native modules | [01](https://github.com/meng-engine/omui/blob/main/examples/01-hello-im), [03](https://github.com/meng-engine/omui/blob/main/examples/03-counter) |
 | A view document (JSON) | interfaces a tool or an agent generates | [12](https://github.com/meng-engine/omui/blob/main/examples/12-notes) |
 
