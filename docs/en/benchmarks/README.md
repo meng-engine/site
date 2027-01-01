@@ -10,7 +10,7 @@ Measured 2026-10-27T22:29:40Z (Linux x86_64, GCC 16.1, release; GPU: Vulkan thro
 | hardware threads | 32 |
 | architecture | x86_64 |
 | memory | 62.5 GiB |
-| system | Ubuntu 24.04.1 LTS, kernel 6.8.0-147-generic |
+| system | Linux |
 | GPU | NVIDIA GeForce RTX 4080 (vulkan) |
 
 ## Notes

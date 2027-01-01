@@ -10,7 +10,7 @@
 | 硬件线程 | 32 |
 | 架构 | x86_64 |
 | 内存 | 62.5 GiB |
-| 系统 | Ubuntu 24.04.1 LTS, kernel 6.8.0-147-generic |
+| 系统 | Linux |
 | GPU | NVIDIA GeForce RTX 4080 (vulkan) |
 
 ## 说明
